@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="182" viewBox="0 0 960 182" role="img">
+  <style>
+    .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+  </style>
+  <rect x="0.5" y="0.5" width="959" height="181" rx="12" fill="#161b22" stroke="#262c36" stroke-width="1"/>
+  <text x="20" y="28" class="sans" font-size="12.5" font-weight="650" fill="#f0f6fc">Answer-First Cross-Source Generation Pipeline</text>
+  <text x="940" y="28" text-anchor="end" class="mono" font-size="10.2" fill="#6e7681">Bit-identical SHA-256 substrate · Python stdlib &amp; 4-Lang HYPERION</text>
+  <rect x="20" y="46" width="198" height="96" rx="8" fill="#102d27" stroke="#34d399" stroke-width="1.6"/>
+  <text x="32" y="65" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.06em" fill="#34d399">1. TRUTH &amp; SPEC</text>
+  <text x="32" y="82" class="sans" font-size="12" font-weight="650" fill="#f0f6fc">Declarative Domain</text>
+  <text x="32" y="100" class="sans" font-size="10.2" fill="#9aa4b2">· JSON or PRISM-LISP spec</text>
+  <text x="32" y="114.5" class="sans" font-size="10.2" fill="#9aa4b2">· SHA-256 / SHA-NI seed</text>
+  <text x="32" y="129.0" class="sans" font-size="10.2" fill="#9aa4b2">· Embed causal chains first</text>
+  <rect x="248" y="46" width="212" height="96" rx="8" fill="#0d1117" stroke="#38bdf8" stroke-width="1"/>
+  <text x="260" y="65" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.06em" fill="#38bdf8">2. MULTI-MODAL EMIT</text>
+  <text x="260" y="82" class="sans" font-size="12" font-weight="650" fill="#f0f6fc">3 Split Data Stores</text>
+  <text x="260" y="100" class="sans" font-size="10.2" fill="#9aa4b2">· SQL shipments table</text>
+  <text x="260" y="114.5" class="sans" font-size="10.2" fill="#9aa4b2">· Warehouse throughput TS</text>
+  <text x="260" y="129.0" class="sans" font-size="10.2" fill="#9aa4b2">· Unstructured news feed</text>
+  <rect x="490" y="46" width="212" height="96" rx="8" fill="#0d1117" stroke="#fbbf24" stroke-width="1"/>
+  <text x="502" y="65" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.06em" fill="#fbbf24">3. NOISE &amp; LINK KNOBS</text>
+  <text x="502" y="82" class="sans" font-size="12" font-weight="650" fill="#f0f6fc">Controlled Degradation</text>
+  <text x="502" y="100" class="sans" font-size="10.2" fill="#9aa4b2">· Dirtiness 0.0 → 1.0</text>
+  <text x="502" y="114.5" class="sans" font-size="10.2" fill="#9aa4b2">· Link Explicitness L1 → L5</text>
+  <text x="502" y="129.0" class="sans" font-size="10.2" fill="#9aa4b2">· Tracked corruption_map</text>
+  <rect x="732" y="46" width="208" height="96" rx="8" fill="#0d1117" stroke="#a78bfa" stroke-width="1"/>
+  <text x="744" y="65" class="mono" font-size="9.2" font-weight="700" letter-spacing="0.06em" fill="#a78bfa">4. SOLVERS &amp; EXPORT</text>
+  <text x="744" y="82" class="sans" font-size="12" font-weight="650" fill="#f0f6fc">Auditable Scoring</text>
+  <text x="744" y="100" class="sans" font-size="10.2" fill="#9aa4b2">· Oracle / Linked / Naive F1</text>
+  <text x="744" y="114.5" class="sans" font-size="10.2" fill="#9aa4b2">· Fortran 2018 anomaly dip</text>
+  <text x="744" y="129.0" class="sans" font-size="10.2" fill="#9aa4b2">· JSON · CSV · SQLite · Lab</text>
+  <line x1="220" y1="94.0" x2="242" y2="94.0" stroke="#6e7681" stroke-width="1.6"/>
+  <polygon points="240,90.0 246,94.0 240,98.0" fill="#6e7681"/>
+  <line x1="462" y1="94.0" x2="484" y2="94.0" stroke="#6e7681" stroke-width="1.6"/>
+  <polygon points="482,90.0 488,94.0 482,98.0" fill="#6e7681"/>
+  <line x1="704" y1="94.0" x2="726" y2="94.0" stroke="#6e7681" stroke-width="1.6"/>
+  <polygon points="724,90.0 730,94.0 724,98.0" fill="#6e7681"/>
+  <path d="M 836 142 L 836 161 L 119 161 L 119 148" fill="none" stroke="#34d399" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <polygon points="115,150 119,143 123,150" fill="#34d399"/>
+  <rect x="292" y="152" width="376" height="17" rx="4" fill="#161b22"/>
+  <text x="480" y="164" text-anchor="middle" class="sans" font-size="10" font-weight="550" fill="#34d399">Ground truth stays invariant across all noise &amp; link levels (Oracle F1 = 1.000)</text>
+</svg>

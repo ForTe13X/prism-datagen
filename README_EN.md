@@ -1,117 +1,137 @@
+<div align="center">
+
 # prism-datagen · HYPERION v2.5
 
-[中文](README.md) · Parent Repo: [ForTe13X/prism](https://github.com/ForTe13X/prism)
+**Deterministic Cross-Source Data Package Generator — Answer-First Ground Truth with Controlled Noise**  
+<sub>Zero-dependency Python stdlib core (<code>datagen/</code>) &amp; 4-language native desktop/CLI (Rust · x86-64 SHA-NI/AVX-512F · PRISM-LISP · Fortran 2018), bit-exact across runtimes.</sub>
 
-A deterministic cross-source data package generator with pre-embedded, always-recoverable ground truth. Now ships with **both** the zero-dependency Python stdlib core (`datagen/`) **and** the **4-language polyglot native multi-platform desktop client & CLI (`hyperion/`: Rust `eframe`/`egui` + hand-written x86-64 `SHA-NI`/`AVX-512F` Assembly + Homoiconic `PRISM-LISP` specs + real GCC Fortran 2018 `ISO_C_BINDING`)**.
+<p>
+  <a href="#benchmark--discriminability-matrix">Benchmark &amp; Grid</a> ·
+  <a href="#link-cliff--dirtiness-curves">Difficulty Curves</a> ·
+  <a href="#generation-pipeline">Pipeline</a> ·
+  <a href="#native-desktop-lab">Desktop Lab</a> ·
+  <a href="#quick-start">Quick Start</a> ·
+  <a href="https://github.com/ForTe13X/prism">Parent: Prism</a> ·
+  <strong><a href="README.md">中文</a></strong>
+</p>
+
+</div>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/charts/kpi-strip-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/charts/kpi-strip-light.svg" />
+    <img src="docs/charts/kpi-strip-dark.svg" alt="Headline metrics: 532.6x 1,000-package sweep speedup, 0.043 ms single package gen+eval, 0.6632 bit-exact F1 parity, 4-language polyglot runtime" width="960" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="docs/media/prism-datagen-hyperion-showcase.gif" alt="PRISM-DATAGEN HYPERION v2.5 showcase: link-explicitness cliff, dirtiness sweep, 3-modality truth-chain cross-highlight, zero-code PRISM-LISP domain switch" width="900" />
+  <br />
+  <sub>HYPERION v2.5 Optical-Refraction Native Desktop · Zero Python/Node runtime · Windows / macOS / Linux</sub>
+</p>
 
 ---
 
-## HYPERION v2.5 Highlights (Native Desktop · 533× Faster Sweeps · 7/7 Bit-Exact Parity)
+## Benchmark & Discriminability Matrix
 
-![PRISM-DATAGEN HYPERION v2.5 Showcase: Link-Explicitness Cliff, Dirtiness Sweep, 3-Modality Truth-Chain Cross-Highlight, Zero-Code PRISM-LISP Spec, and 533x Polyglot Benchmark](docs/media/prism-datagen-hyperion-showcase.gif)
+`hyperion/` combines hardware `SHA-NI`, real `Fortran 2018` anomaly detection (`prism_f90_datagen_anomalies`, `-Werror = 0`, transparent pure-Rust fallback), and multi-threaded Rust to compress the **1,000-package grid sweep (5 dirtiness × 5 link × 40 seeds)** from `3,916 ms` down to **`7.35 ms` (`135,984 pkgs/s`, `532.6×`)** with **`7/7` bit-exact Python parity** (`Grand Mean Linked F1 = 0.6632`).
 
-| Dimension / Live Benchmark | Upstream Python `datagen` (`v1`) | `PRISM-DATAGEN HYPERION v2.5` (4-Lang Native) | Speedup / Verification |
-|---|---:|---:|---|
-| **Single Package Gen + 3-Solver Eval (`d=0.6, L4, ho-0`)** | `3.652 ms` | **`0.043 ms`** | **`86×` faster** |
-| **1,000-Package Grid Sweep (`5 Dirt × 5 Link × 40 Seeds`)** | `3,916.39 ms` (`255 pkgs/s`) | **`7.35 ms`** (**`135,984 pkgs/s`**) | **`532.6×` faster** |
-| **1,000-Package Mean `Linked F1` Parity** | `0.6632` | **`0.6632`** | **Exact 4-decimal parity (`7/7` checks PASS)** |
-| **8-Seed Dirtiness Curve (`d=0.0 → 0.9, L4`)** | `0.6671 → 0.6268 → 0.5729 → 0.5537` | **`0.6671 → 0.6268 → 0.5729 → 0.5537`** | **Bit-identical via hardware `SHA-NI`** |
-| **Throughput Anomaly Dip Detector** | Python loop | **Real Fortran 2018 (`prism_f90_datagen_anomalies`)** | Zero warnings (`-Werror`), pure-Rust fallback |
-| **Declarative Domain Authoring** | JSON spec | **JSON + Homoiconic `PRISM-LISP` (`grid_incident_datagen.lisp`)** | Zero code changes; dynamic theme refraction |
-| **Desktop Experience** | FastAPI + Browser | **Single Native Desktop (`eframe`/`egui` Optical-Refraction UI)** | Windows / macOS / Linux · No Python/Node needed |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/charts/benchmark-heatmap-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/charts/benchmark-heatmap-light.svg" />
+    <img src="docs/charts/benchmark-heatmap-dark.svg" alt="Python v1 to HYPERION v2.5 speedup comparison and 5x5 dirtiness by link-explicitness discriminability grid" width="960" />
+  </picture>
+</p>
 
-### Visual Proof & Desktop Gallery
+---
 
-![PRISM-DATAGEN HYPERION 4-Panel Benchmark, 5x5 Discriminability Grid, 8-Seed Robustness Curves & Live Desktop Lab](docs/media/datagen_sheet_01_hyperion_benchmark.png)
+## Link Cliff & Dirtiness Curves
 
-| Sapphire Optical Desktop · `logistics_demo.json` (3-Modality Cross-Highlight) | Emerald Optical Desktop · `grid_incident_datagen.lisp` (Zero-Code PRISM-LISP Spec) |
-|---|---|
-| ![Datagen Lab JSON](docs/media/desktop_08_datagen_lab.png) | ![Datagen Lab PRISM-LISP](docs/media/desktop_09_datagen_lisp_spec.png) |
+Ground truth stays invariant while two independent controls degrade surface observations: `link_explicitness` (`L1` literal ID → `L5` implicit semantic clues) drives literal `naive` matching off a cliff at `L2` (`0.000`) while `linked` cross-source reasoning holds; `dirtiness` (`0.0 → 0.9`) stacks aliases, unit swaps, missing fields, time shifts, and mojibake into a reproducible robustness curve.
 
-### Native Desktop & Polyglot CLI Quick Start
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/charts/curves-discriminability-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/charts/curves-discriminability-light.svg" />
+    <img src="docs/charts/curves-discriminability-dark.svg" alt="8-seed link-explicitness cliff (L1 to L5) and L4 dirtiness robustness curve (d=0.0 to 0.9)" width="960" />
+  </picture>
+</p>
+
+---
+
+## Generation Pipeline
+
+Causal truth chains are embedded first from a declarative spec (JSON or homoiconic `PRISM-LISP`), split across three heterogeneous stores, and perturbed via deterministic `SHA-256` seeds with full `corruption_map` tracking. Adding a new spec unlocks a new domain with zero engine changes.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/charts/architecture-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/charts/architecture-light.svg" />
+    <img src="docs/charts/architecture-dark.svg" alt="Four-stage answer-first cross-source data package generation pipeline" width="960" />
+  </picture>
+</p>
+
+---
+
+## Native Desktop Lab
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="docs/media/desktop_08_datagen_lab.png"><img src="docs/media/desktop_08_datagen_lab.png" alt="Sapphire optical desktop — logistics_demo.json 3-modality truth-chain cross-highlight" width="100%" /></a><br />
+      <sub><strong>Sapphire · <code>logistics_demo.json</code></strong> — 3-Modality Truth-Chain Cross-Highlight + Fortran Anomaly</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="docs/media/desktop_09_datagen_lisp_spec.png"><img src="docs/media/desktop_09_datagen_lisp_spec.png" alt="Emerald optical desktop — grid_incident_datagen.lisp zero-code PRISM-LISP spec" width="100%" /></a><br />
+      <sub><strong>Emerald · <code>grid_incident_datagen.lisp</code></strong> — Zero-Code Homoiconic PRISM-LISP Domain</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Quick Start
+
+### 4-Language Native Desktop & CLI (`hyperion/`)
 
 ```bash
 cd hyperion
-# 1. Launch interactive native multi-platform Datagen Lab desktop app
-cargo run --release
-
-# 2. Run 1,000-package sweep benchmark + 7/7 Python parity & 5-critic audit
-cargo run --release -- --bench
-
-# 3. Native CLI: generate package, score solvers & export JSON / CSV / SQLite-SQL
-cargo run --release -- --datagen-cli -d 0.6 -l 4 -s ho-0 --export-datagen ./out
+cargo run --release                                                             # Launch native Datagen Lab desktop app
+cargo run --release -- --bench                                                  # 1,000-pkg grid sweep + 7/7 parity audit
+cargo run --release -- --datagen-cli -d 0.6 -l 4 -s ho-0 --export-datagen ./out # Export JSON / CSV / SQLite-SQL
 ```
 
-> If `gfortran` is on `PATH`, `build.rs` automatically compiles the real Fortran 2018 shared library; otherwise a bit-identical pure-Rust path runs transparently.
+### Zero-Dependency Python Core (Python 3.10+)
+
+```bash
+python -m datagen gen -d 0.6 -l 4 -s ho-0 --eval        # Generate package, readable preview & 3-solver eval
+python -m datagen gen -d 0.6 -s ho-0 -o out -f all      # Export JSON / CSV / SQLite
+python -m datagen sweep --over dirtiness                # Sweep a difficulty knob for robustness curves
+```
 
 ---
 
-## How It Works (Original Zero-Dep Python Core Fully Preserved)
+<details>
+<summary><strong>Python API, Optional Web Explorer, Original Demo &amp; Scope</strong></summary>
 
-The generator starts from a known answer, then builds observations around it:
+<br />
 
-1. Define the ground truth, such as "storm event X caused shipments A and B to be delayed".
-2. Split the evidence across multiple sources: shipment tables, warehouse throughput time series, and news items.
-3. Add controlled noise: aliases, unit changes, missing values, shifted timestamps, numeric perturbations, and malformed text.
+```python
+from datagen import evaluate, generate, preview
 
-Two controls shape the difficulty while leaving ground truth invariant:
-
-| Control | Effect |
-|---|---|
-| `dirtiness` from 0 to 1 | Adds aliases, missing fields, unit changes, timestamp shifts, numeric freezes, and mojibake |
-| `link_explicitness` from 1 to 5 | Moves from direct literal identifiers (L1) toward implicit semantic clues (L5) |
-
-## Original Web UI Demo
-
-![23-second highlights: dirtiness sweep, link-explicitness sweep with live discriminability bars, and the truth-chain hover cross-highlight](demo/demo-highlights.gif)
-
-[3.5-minute walkthrough video, Chinese narration with bilingual subtitles](demo/prism-datagen-demo.mp4)
-
-## Python Quick Start
-
-Python 3.10 or newer is required.
-
-```bash
-# Generate a package, print a readable preview, and score the built-in solvers
-python -m datagen gen -d 0.6 -l 4 -s ho-0 --eval
-
-# Export JSON, CSV, and SQLite
-python -m datagen gen -d 0.6 -s ho-0 -o out -f all
-
-# Sweep a difficulty control
-python -m datagen sweep --over dirtiness
+pkg = generate("logistics_demo", dirtiness=0.6, link_explicitness=4, seed="ho-0")
+print(preview(pkg))
+print(evaluate(pkg))
 ```
 
-Optional web UI:
+- **Optional Web UI:** `pip install fastapi uvicorn && python server.py` → `http://127.0.0.1:8123` (3.5-min walkthrough: [demo/prism-datagen-demo.mp4](demo/prism-datagen-demo.mp4) · [highlights GIF](demo/demo-highlights.gif)).
+- **Docs & Artifacts:** [PRD](docs/PRD.md) · [Technical Docs (ZH)](docs/技术文档.md) · [Test Docs (ZH)](docs/测试文档.md) · [User Manual (ZH)](docs/用户手册.md) · [Sample Exports](examples/) · [Chart Generator](scripts/generate_readme_charts.py).
+- **Scope:** Distributions are manually configured synthetic benchmarks (not real logistics measurements); `linked` is a deterministic reference baseline rather than an LLM reasoner; numeric freezing is not yet tracked in `corruption_map`; PDF/NoSQL modalities are out of scope; shares the exact `SHA-256` substrate with parent repo [ForTe13X/prism](https://github.com/ForTe13X/prism).
 
-```bash
-pip install fastapi uvicorn
-python server.py
-```
+</details>
 
-## Built-In Difficulty Checks
+---
 
-| Explicitness | naive F1 | linked F1 |
-|---|---:|---:|
-| L1, direct identifier | 1.000 | 0.800 |
-| L2-L5, increasingly implicit | 0.000 | 0.800 |
-
-## Repository Layout
-
-```text
-hyperion/         New 4-language polyglot native desktop & CLI (Rust + x86-64 ASM + PRISM-LISP + Fortran 2018)
-datagen/          Original zero-dep Python generator core (100% preserved)
-  specs/          Domain specs; add a spec to add a domain
-server.py + web/  Original optional local web explorer
-tests/            Determinism, recoverability, dirtiness, discriminability, export, and CLI tests
-docs/             Technical docs, test docs, user manual, PRD, and media/ showcase gallery
-demo/             Walkthrough video and reproduction scripts
-examples/         Sample JSON, CSV, and SQLite outputs
-```
-
-## Scope
-
-- Distributions are synthetic and manually configured for controlled evaluation, not real-world logistics measurements.
-- The built-in `linked` solver is a deterministic reference baseline, not an LLM semantic reasoning model.
-- Numeric freezing is not currently represented in `corruption_map`; other corruption types are tracked.
-- Shares the exact deterministic `SHA-256` substrate and polyglot architecture with parent repo [ForTe13X/prism](https://github.com/ForTe13X/prism).
+<sub>MIT License © 2026 ForTe13X · <a href="LICENSE">LICENSE</a></sub>
