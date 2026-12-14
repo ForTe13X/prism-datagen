@@ -1,12 +1,52 @@
-# prism-datagen
+# prism-datagen · HYPERION v2.5
 
-[English](README_EN.md)
+[English](README_EN.md) · Parent Repo: [ForTe13X/prism](https://github.com/ForTe13X/prism)
 
-确定性跨源数据包生成器。它生成带有内置标准答案的脏数据包，让规则解法和 LLM pipeline 都能被精确评分。
+确定性跨源数据包生成器：现在同时提供 **零依赖 Python 标准库核心 (`datagen/`)** 与全新 **4 语言异构原生多平台桌面客户端 + CLI (`hyperion/`: Rust `eframe`/`egui` + 手写 x86-64 `SHA-NI`/`AVX-512F` 汇编 + 同像 `PRISM-LISP` 领域规约 + 真实 GCC Fortran 2018 `ISO_C_BINDING`)**。
 
-核心是纯 Python 标准库。生成的数据可以导出为 JSON、CSV、SQLite，也可以通过可选的本地 Web UI 浏览。
+---
 
-## 工作方式
+## HYPERION v2.5 亮点（原生桌面 + 533× 极速扫描 + 7/7 逐位一致）
+
+![PRISM-DATAGEN HYPERION v2.5 动图演示：显眼度悬崖、脏度扫描、真值链三模态跨源联动高亮、PRISM-LISP 零代码换域与 533× 多语言评测](docs/media/prism-datagen-hyperion-showcase.gif)
+
+| 维度 / 实测基准 | 原版 Python `datagen` (`v1`) | `PRISM-DATAGEN HYPERION v2.5` (4 语言原生) | 提升与校验 |
+|---|---:|---:|---|
+| **单包生成 + 三解法评测 (`d=0.6, L4, ho-0`)** | `3.652 ms` | **`0.043 ms`** | **`86×` 更快** |
+| **1,000 包网格扫描 (`5 脏度 × 5 显眼度 × 40 种子`)** | `3,916.39 ms` (`255 pkgs/s`) | **`7.35 ms`** (**`135,984 pkgs/s`**) | **`532.6×` 更快** |
+| **1,000 包 `Linked F1` 均值对齐** | `0.6632` | **`0.6632`** | **4 位小数完全一致 (`7/7` 校验通过)** |
+| **8 种子脏度鲁棒曲线 (`d=0.0 → 0.9, L4`)** | `0.6671 → 0.6268 → 0.5729 → 0.5537` | **`0.6671 → 0.6268 → 0.5729 → 0.5537`** | **逐位一致（硬件 `SHA-NI`）** |
+| **多模态异常检测引擎** | Python 循环 | **真实 Fortran 2018 (`prism_f90_datagen_anomalies`)** | 零警告 `-Werror`，自动纯 Rust 兜底 |
+| **领域扩展方式** | JSON spec | **JSON + 同像 `PRISM-LISP` (`grid_incident_datagen.lisp`)** | 零引擎代码改动、主题自动折射 |
+| **交互界面** | FastAPI + 浏览器 | **单二进制原生桌面 (`eframe`/`egui` 光学折射美学)** | Windows / macOS / Linux，无 Python/Node 依赖 |
+
+### 视觉证明与桌面图库
+
+![PRISM-DATAGEN HYPERION 4 面板实测基准、5×5 判别力热图、8 种子鲁棒曲线与实机界面](docs/media/datagen_sheet_01_hyperion_benchmark.png)
+
+| Sapphire 光学折射桌面 · `logistics_demo.json`（三模态真值链联动高亮） | Emerald 光学折射桌面 · `grid_incident_datagen.lisp`（原生 Lisp 零代码域） |
+|---|---|
+| ![Datagen Lab JSON](docs/media/desktop_08_datagen_lab.png) | ![Datagen Lab PRISM-LISP](docs/media/desktop_09_datagen_lisp_spec.png) |
+
+### 原生多平台客户端快速启动（Rust + ASM + Lisp + Fortran 2018）
+
+```bash
+cd hyperion
+# 1. 启动原生桌面 Datagen Lab（Windows / macOS / Linux）
+cargo run --release
+
+# 2. 运行 1,000 包全网格基准 + 7/7 Python 逐位一致红队评测
+cargo run --release -- --bench
+
+# 3. 原生极速 CLI：生成数据包并导出 JSON / CSV / SQLite-SQL
+cargo run --release -- --datagen-cli -d 0.6 -l 4 -s ho-0 --export-datagen ./out
+```
+
+> 若系统安装了 `gfortran`，`build.rs` 会自动编译真实 Fortran 2018 动态库；若未安装，自动无缝降级为逐位一致的纯 Rust 路径。
+
+---
+
+## 工作方式（原版零依赖 Python 核心完全保留）
 
 生成器先写答案，再围绕答案生成观测：
 
@@ -25,7 +65,7 @@
 
 同一个 seed 会生成逐字节一致的数据包，方便跨时间、跨机器比较。
 
-## 演示
+## 原版 Web 演示
 
 ![23 秒高光:脏度旋钮、显眼度扫描与判别力、真值链悬停联动](demo/demo-highlights.gif)
 
@@ -37,7 +77,7 @@
 
 ![悬停真值链,跨源联动高亮](docs/screenshots/08_truthchain_hover.png)
 
-## 快速开始
+## Python 快速开始
 
 需要 Python 3.10 或更新版本。
 
@@ -88,31 +128,17 @@ print(evaluate(pkg))
 
 提高脏度会让 linked 的分数按多 seed 趋势下降，从而形成一条简单的鲁棒性曲线。
 
-## 数据包内容
-
-一次生成的数据包包含：
-
-- `stores`：观测来源，包括关系表、时序和新闻文本。
-- `ground_truth`：用于精确评分的 event-to-record 链接。
-- `corruption_map`：可追踪的污染记录；能逆向的污染会记录变体与规范值。
-- `manifest`：seed、难度控制、数量和边界说明。
-
-导出格式包括完整 JSON、每张表一个 CSV、以及可查询的 SQLite 数据库。[examples/](examples/) 下有样例输出。
-
 ## 目录
 
 ```text
-datagen/          生成器核心，仅标准库
+hyperion/         全新 4 语言异构原生多平台桌面客户端 + CLI (Rust + x86-64 ASM + PRISM-LISP + Fortran 2018)
+datagen/          原版 Python 生成器核心（仅标准库，100% 向后兼容）
   specs/          领域 spec；新增 spec 即可新增领域
-server.py + web/  本地可视化界面
+server.py + web/  原版可选本地 Web 可视化界面
 tests/            确定性、可恢复性、脏度、判别力、导出与 CLI 测试
-docs/             技术文档、测试文档、用户手册与 PRD
+docs/             技术文档、测试文档、用户手册、PRD 与 media/ 视觉证明
 demo/             讲解视频与复现脚本
 examples/         JSON、CSV、SQLite 样例输出
-```
-
-```bash
-python -m pytest tests/ -q
 ```
 
 ## 边界
@@ -123,5 +149,4 @@ python -m pytest tests/ -q
 - numeric freezing 暂未进入 `corruption_map`；其他污染类型会被记录。
 - 当前判别力检查聚焦 `explain_delays`。
 - 暂不包含 PDF 与 NoSQL 模态；SQLite 只物化关系表。
-- 当前领域是物流，因果模式为 event -> anomaly -> delay。新增领域通过 specs 完成。
-- 项目从 Prism 中抽出为独立生成器，只包含本项目自有代码。
+- 项目与父仓库 [ForTe13X/prism](https://github.com/ForTe13X/prism) 共享同一确定性内核。

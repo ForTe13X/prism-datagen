@@ -1,0 +1,2290 @@
+{
+"004c954a8d44303984f53a73": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0011\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0021\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 601,
+"out": 111
+}
+},
+"00f46ec0d795c9c0dc2555c1": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0012\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 627,
+"out": 94
+}
+},
+"01487623f549e2f839dc55a3": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 585,
+"out": 40
+}
+},
+"028030be8ed8f0f03040eea1": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0015\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0006\",\n        \"SHP-0014\",\n        \"SHP-0019\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 243,
+"out": 122
+}
+},
+"0319ee7214eac0c60d76da1c": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0011\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 211,
+"out": 70
+}
+},
+"037e646c0d9c641bad3e189b": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0024\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0011\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 488,
+"out": 719
+}
+},
+"049895ed4d9337ada417d1f7": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0011\"]\n    }\n  ]\n}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 447,
+"out": 1190
+}
+},
+"04a4f2c6f8a402c0960d8dd5": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0016\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 185,
+"out": 42
+}
+},
+"069cc63ac69fba87307f9f36": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0011\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0023\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 448,
+"out": 1193
+}
+},
+"072935a6c8601c5443ad86ac": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0011\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 218,
+"out": 79
+}
+},
+"074e35621e1dcfe15ba15b2e": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0015\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0002\", \"SHP-0006\", \"SHP-0014\", \"SHP-0019\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 251,
+"out": 87
+}
+},
+"0765f66588984105986ab492": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 418,
+"out": 1042
+}
+},
+"082b0a037d158b84ab76ee26": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0017\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0022\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 235,
+"out": 69
+}
+},
+"0a348be45ee19ac43f04c1f4": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\"]}, {\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 519,
+"out": 68
+}
+},
+"0be5d6f3fc4626b26cd73805": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0024\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0011\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 236,
+"out": 69
+}
+},
+"0c01d99453314733c62277d5": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0011\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0023\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 554,
+"out": 100
+}
+},
+"0c6e74a557b207879e10a1b1": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0020\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0016\"]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 236,
+"out": 97
+}
+},
+"0dd06b0caa949904c1f3e635": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0020\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0016\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 210,
+"out": 54
+}
+},
+"0dfcfc30672f671897664a95": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0011\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0017\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 640,
+"out": 79
+}
+},
+"0e5f63c2ad00608512ef62b2": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0011\",\n        \"SHP-0012\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 209,
+"out": 104
+}
+},
+"0f4ba6f7645bba106786457e": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0017\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 184,
+"out": 42
+}
+},
+"110fccbf3d838f8354ee3665": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0015\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0002\",\n        \"SHP-0006\",\n        \"SHP-0014\",\n        \"SHP-0019\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 251,
+"out": 133
+}
+},
+"1187cc3508199884e1df547e": {
+"content": "{\n    \"answer\": []\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 3498,
+"out": 8
+}
+},
+"133d7682eb1cc58d1d402566": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0011\",\"SHP-0013\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0017\",\"SHP-0021\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 223,
+"out": 70
+}
+},
+"17ed23e7a96a01a371fa2951": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0004\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0008\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 541,
+"out": 93
+}
+},
+"189b8611b9c30d8255496705": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0011\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0021\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 602,
+"out": 111
+}
+},
+"19aea3160420e1b21be54ddc": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0004\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0021\", \"SHP-0024\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 604,
+"out": 88
+}
+},
+"1a33cd7d13d8f59521236ef6": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-006\",\n      \"shipment_ids\": []\n    },\n    {\n      \"news_id\": \"NEWS-004\",\n      \"shipment_ids\": []\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0012\", \"SHP-0011\"]\n    }\n  ]\n}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 444,
+"out": 1534
+}
+},
+"1a497f2b37b8ecb91b4fcf1d": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0022\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 548,
+"out": 100
+}
+},
+"1c9441649b8a2485f94876ce": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0004\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0008\"]},{\"news_id\":\"NEWS-003\",\"shipment_ids\":[\"SHP-0021\",\"SHP-0024\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 541,
+"out": 75
+}
+},
+"1cc1e7c0c0edaf05482e9bee": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0004\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0008\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 543,
+"out": 93
+}
+},
+"1eb3aa54dd41cdc8ac174978": {
+"content": "{\n    \"answer\": []\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 3491,
+"out": 8
+}
+},
+"1f283ef3bb245673d048c297": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0017\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": []\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 497,
+"out": 71
+}
+},
+"1fb2e850a3d3843eaade5172": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0011\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0023\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 576,
+"out": 70
+}
+},
+"20463bc10091ef97e9436285": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0011\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0017\", \"SHP-0021\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 579,
+"out": 88
+}
+},
+"211ed6b9261cf26d748f7ea2": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0015\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0002\",\n        \"SHP-0006\",\n        \"SHP-0014\",\n        \"SHP-0019\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 570,
+"out": 127
+}
+},
+"229bd223591d3114ef676446": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0017\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 521,
+"out": 113
+}
+},
+"2374b0239285fa621a45e3bb": {
+"content": "{\"answer\": [{\"a_id\": \"AX-001\", \"b_tags\": [\"scroll\", \"essay\", \"folio\", \"score\"]}, {\"a_id\": \"AX-002\", \"b_tags\": [\"scroll\", \"manual\", \"fiction\", \"vellum\"]}, {\"a_id\": \"AX-003\", \"b_tags\": [\"poetry\", \"score\", \"drama\", \"vellum\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"essay\", \"atlas\", \"fiction\", \"vellum\"]}, {\"a_id\": \"005\", \"b_tags\": [\"atlas\", \"folio\", \"score\", \"drama\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"atlas\", \"folio\", \"score\", \"drama\"]}, {\"a_id\": \"AX-006\", \"b_tags\": [\"atlas\", \"fiction\", \"quire\", \"codex\"]}, {\"a_id\": \"AX-007\", \"b_tags\": [\"manual\", \"folio\", \"poetry\", \"quire\"]}, {\"a_id\": \"AX-008\", \"b_tags\": [\"essay\", \"folio\", \"quire\", \"vellum\"]}, {\"a_id\": \"AX-009\", \"b_tags\": [\"fiction\", \"codex\", \"drama\", \"vellum\"]}, {\"a_id\": \"AX-010\", \"b_tags\": [\"scroll\", \"manual\", \"score\", \"codex\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"essay\", \"folio\", \"quire\", \"score\"]}, {\"a_id\": \"AX-012\", \"b_tags\": [\"atlas\", \"folio\", \"score\", \"codex\"]}, {\"a_id\": \"AX-013\", \"b_tags\": [\"scroll\", \"poetry\", \"quire\", \"vellum\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"essay\", \"manual\", \"poetry\", \"drama\"]}, {\"a_id\": \"AX-015\", \"b_tags\": [\"scroll\", \"essay\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-016\", \"b_tags\": [\"fiction\", \"quire\", \"drama\", \"vellum\"]}, {\"a_id\": \"AX-017\", \"b_tags\": [\"folio\", \"poetry\", \"quire\", \"codex\"]}, {\"a_id\": \"AX-018\", \"b_tags\": [\"scroll\", \"folio\", \"codex\", \"vellum\"]}, {\"a_id\": \"AX-019\", \"b_tags\": [\"scroll\", \"fiction\", \"codex\", \"vellum\"]}, {\"a_id\": \"AX-020\", \"b_tags\": [\"scroll\", \"atlas\", \"poetry\", \"score\"]}, {\"a_id\": \"AX-021\", \"b_tags\": [\"essay\", \"folio\", \"poetry\", \"quire\"]}, {\"a_id\": \"AX-022\", \"b_tags\": [\"manual\", \"quire\", \"score\", \"codex\"]}, {\"a_id\": \"AX-023\", \"b_tags\": [\"essay\", \"manual\", \"atlas\", \"folio\"]}, {\"a_id\": \"AX-024\", \"b_tags\": [\"scroll\", \"atlas\", \"score\", \"drama\"]}, {\"a_id\": \"AX-025\", \"b_tags\": [\"atlas\", \"folio\", \"score\", \"codex\"]}, {\"a_id\": \"AX-026\", \"b_tags\": [\"scroll\", \"fiction\", \"score\", \"vellum\"]}, {\"a_id\": \"AX-027\", \"b_tags\": [\"essay\", \"manual\", \"quire\", \"drama\"]}, {\"a_id\": \"AX-028\", \"b_tags\": [\"scroll\", \"fiction\", \"score\", \"vellum\"]}, {\"a_id\": \"AX-029\", \"b_tags\": [\"scroll\", \"fiction\", \"codex\", \"vellum\"]}, {\"a_id\": \"AX-030\", \"b_tags\": [\"scroll\", \"atlas\", \"poetry\", \"score\"]}, {\"a_id\": \"AX-031\", \"b_tags\": [\"scroll\", \"essay\", \"folio\", \"score\"]}, {\"a_id\": \"AX-032\", \"b_tags\": [\"scroll\", \"manual\", \"fiction\", \"vellum\"]}, {\"a_id\": \"AX-033\", \"b_tags\": [\"poetry\", \"score\", \"drama\", \"vellum\"]}, {\"a_id\": \"AX-034\", \"b_tags\": [\"essay\", \"atlas\", \"fiction\", \"vellum\"]}, {\"a_id\": \"AX-035\", \"b_tags\": [\"atlas\", \"folio\", \"score\", \"drama\"]}, {\"a_id\": \"AX-036\", \"b_tags\": [\"atlas\", \"fiction\", \"quire\", \"codex\"]}, {\"a_id\": \"AX-037\", \"b_tags\": [\"manual\", \"folio\", \"poetry\", \"quire\"]}, {\"a_id\": \"AX-038\", \"b_tags\": [\"essay\", \"folio\", \"quire\", \"vellum\"]}, {\"a_id\": \"AX-039\", \"b_tags\": [\"fiction\", \"codex\", \"drama\", \"vellum\"]}, {\"a_id\": \"AX-040\", \"b_tags\": [\"scroll\", \"manual\", \"score\", \"codex\"]}, {\"a_id\": \"004\", \"b_tags\": [\"essay\", \"folio\", \"quire\", \"score\"]}, {\"a_id\": \"AX-041\", \"b_tags\": [\"atlas\", \"folio\", \"004\", \"codex\"]}, {\"a_id\": \"AX-042\", \"b_tags\": [\"scroll\", \"poetry\", \"quire\", \"vellum\"]}, {\"a_id\": \"AX-043\", \"b_tags\": [\"essay\", \"manual\", \"poetry\", \"drama\"]}, {\"a_id\": \"AX-044\", \"b_tags\": [\"scroll\", \"essay\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-045\", \"b_tags\": [\"fiction\", \"quire\", \"drama\", \"vellum\"]}, {\"a_id\": \"AX-046\", \"b_tags\": [\"folio\", \"poetry\", \"quire\", \"codex\"]}, {\"a_id\": \"AX-047\", \"b_tags\": [\"scroll\", \"folio\", \"codex\", \"vellum\"]}, {\"a_id\": \"AX-048\", \"b_tags\": [\"scroll\", \"fiction\", \"codex\", \"vellum\"]}, {\"a_id\": \"AX",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 3535,
+"out": 1500
+}
+},
+"23a288a7c50027dd0cbaad50": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\"]}, {\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-00400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 578,
+"out": 700
+}
+},
+"23c20071a9dd727452c8c46e": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-003\",\"shipment_ids\":[]},{\"news_id\":\"NEWS-004\",\"shipment_ids\":[]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0021\",\"SHP-0024\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0004\"]},{\"news_id\":\"NEWS-007\",\"shipment_ids\":[]},{\"news_id\":\"NEWS-005\",\"shipment_ids\":[]},{\"news_id\":\"NEWS-006\",\"shipment_ids\":[]},{\"news_id\":\"NEWS-008\",\"shipment_ids\":[]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 468,
+"out": 1279
+}
+},
+"23faa9b8d321b07c18525ae4": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0011\", \"SHP-0013\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 647,
+"out": 59
+}
+},
+"24a0efadbb0be7c93de303fb": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\", \"SHP-00021\", \"SHP-00024\"]}, {\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0004\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 244,
+"out": 80
+}
+},
+"25390b56aa243cb8a71ed82b": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0015\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0002\",\"SHP-0006\",\"SHP-0014\",\"SHP-0019\"]}]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 223,
+"out": 73
+}
+},
+"25c402b320fad09de9de804e": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0007\",\"SHP-0011\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0023\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 209,
+"out": 54
+}
+},
+"25efabf284b8d6f6b88dcc70": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0008\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 579,
+"out": 53
+}
+},
+"28f545d2583f15edcecda89e": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0011\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0023\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 445,
+"out": 1002
+}
+},
+"29900743e2b39afbe299666f": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0011\", \"SHP-0012\"]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 235,
+"out": 97
+}
+},
+"29ba1edf96ea95a028649575": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0024\"]}, {\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0011\", \"SHP-0012\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 235,
+"out": 69
+}
+},
+"2a3da4559e03fbb05ff6dd60": {
+"content": "{\"answer\": []}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 3550,
+"out": 7
+}
+},
+"2b1f970171ec7a7b5bc88592": {
+"content": "{\n    \"answer\": []\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 3492,
+"out": 8
+}
+},
+"2c2d5204c2c8b901bd176feb": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0011\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0023\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 554,
+"out": 67
+}
+},
+"2c345fc7ae1b22e5f2f8c214": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0008\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 589,
+"out": 70
+}
+},
+"2dbdfa50f904ba8778345b44": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0011\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0023\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 588,
+"out": 100
+}
+},
+"2de37e78a1d97d109774bab0": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0011\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0023\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 566,
+"out": 47
+}
+},
+"2f0feb5c275365f58115ddc6": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0023\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0007\",\"SHP-0011\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 182,
+"out": 316
+}
+},
+"2f2711127475e26dd09ef1a7": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0011\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 510,
+"out": 1085
+}
+},
+"2f882e79582a5b55630e7f78": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0020\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0016\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 444,
+"out": 1304
+}
+},
+"31f3c9fef476bb6958ddca8f": {
+"content": "{\"answer\": [{\"a_id\": \"AX-003\", \"b_tags\": [\"bmc\", \"core\", \"rack\", \"zone\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"bmc\", \"tor\", \"rack\", \"zone\"]}, {\"a_id\": \"AX-007\", \"b_tags\": [\"bmc\", \"leaf\", \"psu\", \"pdu\"]}, {\"a_id\": \"AX-008\", \"b_tags\": [\"leaf\", \"psu\", \"spine\", \"pdu\"]}, {\"a_id\": \"AX-010\", \"b_tags\": [\"nic\", \"core\", \"psu\", \"zone\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"bmc\", \"blade\", \"tor\", \"rack\"]}, {\"a_id\": \"AX-012\", \"b_tags\": [\"bmc\", \"blade\", \"core\", \"rack\"]}, {\"a_id\": \"AX-013\", \"b_tags\": [\"vlan\", \"core\", \"pdu\", \"zone\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"vlan\", \"core\", \"psu\", \"zone\"]}, {\"a_id\": \"AX-015\", \"b_tags\": [\"leaf\", \"nic\", \"psu\", \"spine\"]}, {\"a_id\": \"AX-016\", \"b_tags\": [\"bmc\", \"pdu\", \"rack\", \"zone\"]}, {\"a_id\": \"AX-017\", \"b_tags\": [\"bmc\", \"blade\", \"core\", \"zone\"]}, {\"a_id\": \"AX-018\", \"b_tags\": [\"core\", \"psu\", \"spine\", \"zone\"]}, {\"a_id\": \"AX-019\", \"b_tags\": [\"core\", \"tor\", \"spine\", \"rack\"]}, {\"a_id\": \"AX-020\", \"b_tags\": [\"bmc\", \"tor\", \"spine\", \"rack\"]}, {\"a_id\": \"axis-021\", \"b_tags\": [\"nic\", \"psu\", \"tor\", \"rack\"]}, {\"a_id\": \"AX-022\", \"b_tags\": [\"bmc\", \"leaf\", \"core\", \"pdu\"]}, {\"a_id\": \"AX-023\", \"b_tags\": [\"psu\", \"tor\", \"spine\", \"pdu\"]}, {\"a_id\": \"AX-024\", \"b_tags\": [\"bmc\", \"vlan\", \"core\", \"psu\"]}, {\"a_id\": \"AX-025\", \"b_tags\": [\"leaf\", \"nic\", \"vlan\", \"tor\"]}, {\"a_id\": \"AX-026\", \"b_tags\": [\"blade\", \"nic\", \"tor\", \"zone\"]}, {\"a_id\": \"AX-001\", \"b_tags\": [\"leaf\", \"vlan\", \"core\", \"zone\"]}, {\"a_id\": \"AX-002\", \"b_tags\": [\"psu\", \"spine\", \"rack\", \"zone\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"vlan\", \"core\", \"tor\", \"zone\"]}, {\"a_id\": \"AX-006\", \"b_tags\": [\"blade\", \"vlan\", \"psu\", \"rack\"]}, {\"a_id\": \"AX-009\", \"b_tags\": [\"blade\", \"core\", \"psu\", \"rack\"]}, {\"a_id\": \"000-AX\", \"b_tags\": [\"leaf\", \"spine\", \"pdu\", \"rack\"]}, {\"a_id\": \"AX-000\", \"b_tags\": [\"leaf\", \"spine\", \"pdu\", \"rack\"]}, {\"a_id\": \"AX-013\", \"b_tags\": [\"vlan\", \"core\", \"pdu\", \"zone\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"000-AX\", \"000-AX\", \"000-AX\", \"000-AX\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"vlan\", \"core\", \"psu\", \"zone\"]}, {\"a_id\": \"AX-015\", \"b_tags\": [\"leaf\", \"nic\", \"psu\", \"spine\"]}, {\"a_id\": \"AX-016\", \"b_tags\": [\"bmc\", \"pdu\", \"rack\", \"zone\"]}, {\"a_id\": \"AX-017\", \"b_tags\": [\"bmc\", \"blade\", \"core\", \"zone\"]}, {\"a_id\": \"AX-018\", \"b_tags\": [\"core\", \"psu\", \"spine\", \"zone\"]}, {\"a_id\": \"AX-019\", \"b_tags\": [\"core\", \"tor\", \"spine\", \"rack\"]}, {\"a_id\": \"AX-020\", \"b_tags\": [\"bmc\", \"tor\", \"spine\", \"rack\"]}, {\"a_id\": \"AX-021\", \"b_tags\": [\"nic\", \"psu\", \"tor\", \"rack\"]}, {\"a_id\": \"AX-022\", \"b_tags\": [\"bmc\", \"hall\", \"core\", \"pdu\"]}, {\"a_id\": \"AX-023\", \"b_tags\": [\"psu\", \"tor\", \"spine\", \"pdu\"]}, {\"a_id\": \"AX-024\", \"b_tags\": [\"bmc\", \"vlan\", \"core\", \"psu\"]}, {\"a_id\": \"AX-025\", \"b_tags\": [\"leaf\", \"nic\", \"vlan\", \"tor\"]}, {\"a_id\": \"AX-026\", \"b_tags\": [\"blade\", \"nic\", \"tor\", \"zone\"]}, {\"a_id\": \"AX-000\", \"b_tags\": [\"leaf\", \"spine\", \"pdu\", \"rack\"]}, {\"a_id\": \"AX-001\", \"b_tags\": [\"leaf\", \"vlan\", \"core\", \"zone\"]}, {\"a_id\": \"AX-002\", \"b_tags\": [\"psu\", \"spine\", \"rack\", \"zone\"]}, {\"a_id\": \"AX-003\", \"b_tags\": [\"bmc\", \"core\", \"rack\", \"zone\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"vlan\", \"core\", \"tor\", \"zone\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"bmc\", \"tor\", \"rack\", \"zone\"]}, {\"a_id\": \"AX-006\", \"b",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 3515,
+"out": 1500
+}
+},
+"326cd2bd83e1ddfa26b2ec1e": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0024\"]}, {\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0017\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 579,
+"out": 68
+}
+},
+"33ca2b2f58a2b98503d9bc50": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0011\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0021\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 569,
+"out": 104
+}
+},
+"3549567ba4b5fc3e1d69a9fe": {
+"content": "{\n    \"answer\": []\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 3479,
+"out": 8
+}
+},
+"355ede83ec426dc101f2afc4": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0022\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 442,
+"out": 808
+}
+},
+"377da4804f6e2364e5165ac8": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0024\"]}, {\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0012\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 550,
+"out": 60
+}
+},
+"3897c2d4e6c41209a9cdc129": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0021\",\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0004\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 578,
+"out": 135
+}
+},
+"391af24e45618baac2e4a676": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0011\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 588,
+"out": 79
+}
+},
+"394c24d40ede1d9d76353627": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0008\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 177,
+"out": 56
+}
+},
+"39975c006b4010b7aa83c41d": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0011\", \"SHP-0012\", \"SHP-0017\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 224,
+"out": 88
+}
+},
+"3aa625a3b727408181567d78": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0011\",\"SHP-0013\"]},{\"news_id\":\"NEWS-007\",\"shipment_ids\":[\"SHP-0017\",\"SHP-0021\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 223,
+"out": 70
+}
+},
+"3bb12899f625efeaef325550": {
+"content": "{\"answer\": [{\"a_id\": \"AX-001\", \"b_tags\": [\"codex\", \"fiction\", \"poetry\", \"vellum\"]}, {\"a_id\": \"AX-003\", \"b_tags\": [\"drama\", \"folio\", \"quire\", \"scroll\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"codex\", \"fiction\", \"folio\", \"poetry\"]}, {\"a_id\": \"005\", \"b_tags\": [\"codex\", \"manual\", \"poetry\", \"vellum\"]}, {\"a_id\": \"AX-010\", \"b_tags\": [\"codex\", \"manual\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"a_id\", \"drama\", \"manual\", \"poetry\", \"score\"]}, {\"a_id\": \"AX-012\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"scroll\"]}, {\"a_id\": \"id\", \"b_tags\": [\"atlas\", \"essay\", \"manual\", \"poetry\"]}, {\"a_id\": \"AX-016\", \"b_tags\": [\"atlas\", \"essay\", \"manual\", \"poetry\"]}, {\"a_id\": \"AX-019\", \"b_tags\": [\"codex\", \"folio\", \"manual\", \"quire\"]}, {\"a_id\": \"AX-020\", \"b_tags\": [\"codex\", \"fiction\", \"poetry\", \"scroll\"]}, {\"a_id\": \"AX-021\", \"b_tags\": [\"codex\", \"drama\", \"score\", \"vellum\"]}, {\"a_id\": \"AX-024\", \"b_tags\": [\"poetry\", \"quire\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-025\", \"b_tags\": [\"codex\", \"poetry\", \"scroll\", \"vellum\"]}, {\"a_id\": \"AX-029\", \"b_tags\": [\"atlas\", \"drama\", \"folio\", \"score\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"drama\", \"manual\", \"poetry\", \"score\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"a_id\", \"drama\", \"manual\", \"poetry\", \"score\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [ \"codex\", \"fiction\", \"poetry\", \"vellum\" ]}, {\"a_id\": \"AX-011\", \"b_tags\": [ \"codex\", \"fiction\", \"poetry\", \"vellum\" ]}, {\"a_id\": \"AX-011\", \"b_tags\": [ \"codex\", \"fiction\", \"poetry\", \"vellum\" ]}, {\"a_id\": \"AX-011\", \"b_tags\": [ \"codex\", \"fiction\", \"poetry\", \"vellum\" ]}, {\"a_id\": \"AX-011\", \"b_tags\": [ \"codex\", \"fiction\", \"poetry\", \"vellum\" ]}, {\"a_id\": \"AX-011\", \"b_tags\": [ \"codex\", \"fiction\", \"poetry\", \"vellum\" ]}, {\"a_id\": \"AX-011\", \"b_tags\": [ \"codex\", \"fiction\", \"poetry\", \"vellum\" ]}, {\"a_id\": \"AX-011\", \"b_tags\": [ \"codex\", \"fiction\", \"poetry\", \"vellum\"]}\n    ]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 552,
+"out": 805
+}
+},
+"3c3509c16152a840977baeb3": {
+"content": "{\"answer\": [{\"a_id\": \"AX-001\", \"b_tags\": [\"fiction\", \"manual\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-002\", \"b_tags\": [\"drama\", \"poetry\", \"quire\", \"score\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"atlas\", \"fiction\", \"poetry\", \"scroll\"]}, {\"a_id\": \"AX-006\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"manual\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"codex\", \"drama\", \"quire\", \"vellum\"]}, {\"a_id\": \"AX-012\", \"b_tags\": [\"codex\", \"drama\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"drama\", \"fiction\", \"folio\", \"manual\"]}, {\"a_id\": \"AX-015\", \"b_tags\": [\"fiction\", \"manual\", \"score\", \"vellum\"]}, {\"a_id\": \"AX-017\", \"b_tags\": [\"codex\", \"essay\", \"score\", \"vellum\"]}, {\"a_id\": \"AX-021\", \"b_tags\": [\"atlas\", \"codex\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-023\", \"b_tags\": [\"fiction\", \"poetry\", \"scroll\", \"vellum\"]}, {\"a_id\": \"AX-026\", \"b_tags\": [\"atlas\", \"manual\", \"poetry\", \"score\"]}, {\"a_id\": \"AX-027\", \"b_tags\": [\"fiction\", \"folio\", \"poetry\", \"scroll\"]}, {\"a_id\": \"AX-028\", \"b_tags\": [\"thought\", \"essay\", \"poetry\", \"score\"]}, {\"a_id\": \"AX-029\", \"b_tags\": [\"thought\", \"essay\", \"poetry\", \"score\"]}, {\"a_id\": \"AX-030\", \"b_tags\": [\"codex\", \"essay\", \"score\", \"vellum\"]}, {\"a_id\": \"AX-031\", \"b_tags\": [\"thought\", \"essay\", \"poetry\", \"score\"]}, {\"a_id\": \"AX-032\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-033\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-034\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-035\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-036\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-037\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-038\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-039\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-040\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-041\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"vellum\"]}, {\"a_id\": \"001\", \"b_tags\": [\"fiction\", \"manual\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-001\", \"b_tags\": [\"fiction\", \"manual\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-002\", \"b_tags\": [\"drama\", \"poetry\", \"quire\", \"score\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"vellum\"]}, {\"a_id\": \"001\", \"b_tags\": [\"fiction\", \"manual\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"atlas\", \"fiction\", \"poetry\", \"scroll\"]}, {\"a_id\": \"AX-006\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"manual\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"codex\", \"drama\", \"quire\", \"vellum\"]}, {\"a_id\": \"AX-012\", \"b_tags\": [\"codex\", \"drama\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"drama\", \"fiction\", \"folio\", \"manual\"]}, {\"a_id\": \"AX-015\", \"b_tags\": [\"erased\", \"fiction\", \"manual\", \"score\", \"vellum\"]}, {\"a_id\": \"AX-017\", \"b_tags\": [\"codex\", \"essay\", \"score\", \"vellum\"]}, {\"a_id\": \"AX-021\", \"b_tags\": [\"atlas\", \"codex\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-023\", \"b_tags\": [\"fiction\", \"poetry\", \"scroll\", \"vellum\"]}, {\"a_id\": \"AX-026\", \"b_tags\": [\"atlas\", \"manual\", \"poetry\", \"score\"]}, {\"a_id\": \"AX-027\", \"b_tags\": [\"fiction\", \"folio\", \"poetry\", \"scroll\"]}, {\"a_id\": \"AX-028\", \"b_tags\": [\"thought\", \"essay\", \"thought\", \"score\"]}, {\"a_id\": \"AX-029\", \"b_tags\": [\"thought\", \"essay\", \"thought\", \"score\"]}, {\"a_id\": \"AX-030\", \"b_tags\": [\"codex\", \"essay\", \"score\", \"vellum\"]}, {\"a_id\": \"AX-031\", \"b_tags\": [\"thought\", \"essay\", \"thought\", \"score\"]}, {\"a_id\": \"001\", \"b_tags\": [\"fiction\", \"manual\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-001\", \"b_tags\": [\"fiction\", \"001\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 605,
+"out": 1500
+}
+},
+"3d05dcb9d3683786ccbe21ca": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\"]}, {\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0004\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 579,
+"out": 64
+}
+},
+"3d1eb9b51546e979bdb01ac8": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0011\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0021\",\"SHP-0017\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 554,
+"out": 1214
+}
+},
+"3f7a1d6dcff3d89dd5373042": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0016\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 621,
+"out": 49
+}
+},
+"40406089b86329c9eaedb898": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0011\", \"SHP-0012\", \"SHP-0017\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0024\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 243,
+"out": 78
+}
+},
+"409e23bfa6f650f8816212f4": {
+"content": "{\n  \"answer\": [\n    {\"a_id\": \"AX-001\", \"b_tags\": [\"codex\", \"fiction\", \"poetry\", \"vellum\"]},\n    {\"a_id\": \"AX-003\", \"b_tags\": [\"drama\", \"folio\", \"quire\", \"scroll\"]},\n    {\"a_id\": \"AX-004\", \"b_tags\": [\"codex\", \"fiction\", \"folio\", \"poetry\"]},\n    {\"a_id\": \"AX-005\", \"b_tags\": [\"codex\", \"manual\", \"poetry\", \"vellum\"]},\n    {\"a_id\": \"AX-010\", \"b_tags\": [\"codex\", \"manual\", \"score\", \"scroll\"]},\n    {\"a_id\": \"AX-011\", \"b_tags\": [\"drama\", \"manual\", \"poetry\", \"score\"]},\n    {\"a_id\": \"AX-012\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"scroll\"]},\n    {\"a_id\": \"AX-016\", \"b_tags\": [\"atlas\", \"essay\", \"manual\", \"poetry\"]},\n    {\"a_id\": \"AX-019\", \"b_tags\": [\"codex\", \"folio\", \"manual\", \"quire\"]},\n    {\"a_id\": \"AX-020\", \"b_tags\": [\"codex\", \"fiction\", \"poetry\", \"scroll\"]},\n    {\"a_id\": \"AX-021\", \"b_tags\": [\"codex\", \"drama\", \"score\", \"vellum\"]},\n    {\"a_id\": \"AX-024\", \"b_tags\": [\"poetry\", \"quire\", \"score\", \"scroll\"]},\n    {\"a_id\": \"AX-025\", \"b_tags\": [\"codex\", \"poetry\", \"scroll\", \"vellum\"]},\n    {\"a_id\": \"AX-029\", \"b_tags\": [\"atlas\", \"drama\", \"folio\", \"score\"]}\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 565,
+"out": 442
+}
+},
+"424f18d0857dad69847eb360": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0021\", \"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0004\"]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 244,
+"out": 106
+}
+},
+"427a11e41e562202fa290359": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0016\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 623,
+"out": 42
+}
+},
+"435cc958872ac45f125f2fea": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0011\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0021\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 632,
+"out": 105
+}
+},
+"46254467d2ab97cbcf035494": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0004\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0021\", \"SHP-0024\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 552,
+"out": 88
+}
+},
+"466f640dce9393d28c64a798": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0011\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0017\",\n        \"SHP-0021\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 632,
+"out": 116
+}
+},
+"469c083894f1dd239cc59737": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0023\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0007\",\n        \"SHP-0011\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 235,
+"out": 111
+}
+},
+"47137804a8da4f867468b256": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0021\",\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0004\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 617,
+"out": 122
+}
+},
+"4873fb61b7593fd95f7e13cf": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0024\"]}, {\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0017\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 578,
+"out": 68
+}
+},
+"48b0eb6e6c0e6755184a4ed7": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0017\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 145,
+"out": 67
+}
+},
+"48ca5574d76845320cf09fb8": {
+"content": "{\"answer\": [{\"a_id\": \"AX-003\", \"b_tags\": [\"codex\", \"folio\", \"poetry\", \"score\"]}, {\"a_id\": \"AX-006\", \"b_tags\": [\"essay\", \" \" , \"poetry\", \"quire\"]}, {\"a_id\": \"AX-008\", \"b_tags\": [\"atlas\", \"poetry\", \"quire\", \"vellum\"]}, {\"a_id\": \"AX-010\", \"b_tags\": [\"fiction\", \"quire\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [ \"codex\", \"folio\", \"poetry\", \"scroll\"]}, {\"a_id\": \"AX-017\", \"b_tags\": [\"atlas\", \"drama\", \"poetry\", \"vellum\"]}, {\"a_id\": \"id_001\", \"b_tags\": [\"codex\", \"quire\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-0020\", \"b_tags\": [\"codex\", \"quire\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-021\", \"b_tags\": [\"codex\", \"folio\", \"score\", \"vell \"] } , {\"a_id\": \"AX-022\", \"b_tags\": [\"atlas\", \"poetry\", \"score\", \"vellum\"]}, {\"a_id\": \"AX-024\", \"b_tags\": [\"atlas\", \"poetry\", \"quire\", \"vellum\"]} ]\n}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 472,
+"out": 356
+}
+},
+"49176809fddbb7a280f4be88": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0015\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0002\",\n        \"SHP-0006\",\n        \"SHP-0014\",\n        \"SHP-0019\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 604,
+"out": 133
+}
+},
+"49f6ad20f1951c7af6801cc5": {
+"content": "{\n    \"answer\": []\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 3513,
+"out": 8
+}
+},
+"4aa4f10aa2e96f5eb8b4a241": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0015\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0002\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 646,
+"out": 68
+}
+},
+"4b73e124c018a11b814113e4": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0011\", \"SHP-0013\"]}, {\"news_id\": \"NEWS-007\", \"shipment_ids\": [\"SHP-0017\", \"SHP-0021\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 251,
+"out": 87
+}
+},
+"4d3f185139f5ea923fe870c3": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0004\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\"]\n    },\n    {\n      \"news_id\": \"NEWS-003\",\n      \"shipment_ids\": []\n    },\n    {\n      \"news_id\": \"NEWS-004\",\n      \"shipment_ids\": []\n    },\n    {\n      \"news_id\": \"NEWS-005\",\n      \"shipment_ids\": []\n    },\n    {\n      \"news_id\": \"NEWS-006\",\n      \"shipment_ids\": []\n    },\n    {\n      \"news_id\": \"NEWS-007\",\n      \"shipment_ids\": []\n    },\n    {\n      \"news_id\": \"NEWS-008\",\n      \"shipment_ids\": []\n    }\n  ]\n}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 470,
+"out": 1966
+}
+},
+"4dcaba40e1762633ab3bd651": {
+"content": "{\"answer\": [\n  {\n    \"news_id\": \"NEWS-002\",\n    \"shipment_ids\": []\n  },\n  {\n    \"news_id\": \"NEWS-001\",\n    \"shipment_ids\": [\n      \"SHP-0008\"\n    ]\n  },\n  {\n    \"news_id\": \"NEWS-008\",\n    \"shipment_ids\": []\n  }\n]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 484,
+"out": 102
+}
+},
+"4eff469a9ddc0b7a104f28d6": {
+"content": "{\"x\": \"hello\"}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 24,
+"out": 7
+}
+},
+"4f0f78fd02fa7887cb23dfb5": {
+"content": "{\"answer\": [{\"a_id\": \"AX-001\", \"b_tags\": [\"score\", \"drama\", \"atlas\", \"folio\"]}, {\"a_id\": \"AX-002\", \"b_tags\": [\"vellum\", \"poetry\", \"drama\", \"fiction\"]}, {\"a_id\": \"AX-003\", \"b_tags\": [\"poetry\", \"1.787, 5.204, 21.999, 0.68\", \"fiction\", \"folio\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"score\", \"scroll\", \"manual\", \"codex\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"scroll\", \"fiction\", \"atlas\", \"folio\"]}, {\"a_id\": \"AX-006\", \"b_tags\": [\"vellum\", \"score\", \"codex\", \"drama\"]}, {\"a_id\": \"AX-007\", \"b_tags\": [\"score\", \"drama\", \"fiction\", \"atlas\"]}, {\"a_id\": \"AX-008\", \"b_tags\": [\"poetry\", \"manual\", \"essay\", \"folio\"]}, {\"a_id\": \"AX-009\", \"b_tags\": [\"quire\", \"scroll\", \"essay\", \"atlas\"]}, {\"a_id\": \"AX-010\", \"b_tags\": [\"poetry\", \"score\", \"manual\", \"drama\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"poetry\", \"quire\", \"codex\", \"essay\"]}, {\"a_id\": \"AX-012\", \"b_tags\": [\"quire\", \"scroll\", \"drama\", \"folio\"]}, {\"a_id\": \"AX-013\", \"b_tags\": [\"manual\", \"codex\", \"drama\", \"essay\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"quire\", \"manual\", \"codex\", \"folio\"]}, {\"a_id\": \"AX-015\", \"b_tags\": [\"vellum\", \"quire\", \"drama\", \"essay\"]}, {\"a_id\": \"AX-016\", \"b_tags\": [\"vellum\", \"quire\", \"manual\", \"drama\"]}, {\"a_id\": \"AX-017\", \"b_tags\": [\"vellum\", \"score\", \"drama\", \"essay\"]}, {\"a_id\": \"AX-018\", \"b_tags\": [\"score\", \"manual\", \"codex\", \"essay\"]}, {\"a_id\": \"AX-019\", \"b_tags\": [\"vellum\", \"poetry\", \"manual\", \"codex\"]}, {\"a_id\": \"AX-020\", \"b_tags\": [\"poetry\", \"codex\", \"fiction\", \"folio\"]}, {\"a_id\": \"AX-021\", \"b_tags\": [\"poetry\", \"scroll\", \"drama\", \"atlas\"]}, {\"a_id\": \"AX-022\", \"b_tags\": [\"score\", \"drama\", \"essay\", \"atlas\"]}, {\"a_id\": \"AX-023\", \"b_tags\": [\"poetry\", \"manual\", \"essay\", \"atlas\"]}, {\"a_id\": \"AX.024\", \"b_tags\": [\"poetry\", \"quire\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-025\", \"b_tags\": [\"poetry\", \"scroll\", \"codex\", \"fiction\"]}, {\"a_id\": \"AX-026\", \"b_tags\": [\"vellum\", \"poetry\", \"codex\", \"fiction\"]}, {\"a_id\": \"AX-027\", \"b_tags\": [\"vellum\", \"poetry\", \"manual\", \"drama\"]}, {\"a_id\": \"AX-028\", \"b_tags\": [\"vellum\", \"poetry\", \"scroll\", \"codex\"]}, {\"a_id\": \"AX-029\", \"b_tags\": [\"vellum\", \"codex\", \"fiction\", \"folio\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 3528,
+"out": 907
+}
+},
+"4ff112d0bcf7e4adc02c1875": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0011\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0021\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 647,
+"out": 111
+}
+},
+"5031a1f0ac410a9885bf19e1": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0011\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 576,
+"out": 100
+}
+},
+"50854451de88e8ab6b688e89": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0011\", \"SHP-0013\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0017\", \"SHP-0021\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 231,
+"out": 97
+}
+},
+"5248503b8f45b0490c1ef279": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0015\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0006\",\"SHP-0014\",\"SHP-0019\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 599,
+"out": 1757
+}
+},
+"531a7ffa557b8d1b9a73c88b": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0016\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 607,
+"out": 38
+}
+},
+"53a58af1d1ae4447c8f911f1": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0011\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0023\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 576,
+"out": 70
+}
+},
+"53b08f39d589dfe0527025e3": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0008\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 520,
+"out": 567
+}
+},
+"546b6eadf47794f11b5ac7d0": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0024\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0011\",\"SHP-0012\",\"SHP-0017\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 187,
+"out": 189
+}
+},
+"54e930ef3730a273bf3cc942": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0011\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0024\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 563,
+"out": 70
+}
+},
+"55bf8a078525b88416b10f2f": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"N1\",\n      \"shipment_ids\": [\"S1\", \"S2\", \"S3\"]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 271,
+"out": 53
+}
+},
+"55ec36d5cc3f3404551732c9": {
+"content": "{\"answer\": [\n  {\n    \"news_id\": \"NEWS-001\",\n    \"shipment_ids\": [\n      \"SHP-0024\"\n    ]\n  },\n  {\n    \"news_id\": \"NEWS-002\",\n    \"shipment_ids\": [\n      \"SHP-0011\"\n    ]\n  }\n]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 552,
+"out": 88
+}
+},
+"56d2f921d25452470d672c89": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 164,
+"out": 40
+}
+},
+"57dfdcf389504f03f2b49a53": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0017\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 145,
+"out": 203
+}
+},
+"58378f3080ebc8c60138d20c": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0017\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 519,
+"out": 113
+}
+},
+"5a0d98a2c113242f1dcaa882": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0024\"]}, {\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0012\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 633,
+"out": 68
+}
+},
+"5c7eac78c8fe4752e4116511": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0017\",\n        \"SHP-0012\",\n        \"SHP-0011\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 578,
+"out": 122
+}
+},
+"5cd5e4e803f698ba53c0e2b9": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0015\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0002\", \"SHP-0014\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 604,
+"out": 77
+}
+},
+"5e04bb092b581f73333b10ee": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0015\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0002\",\"SHP-0006\",\"SHP-0014\",\"SHP-0019\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 192,
+"out": 374
+}
+},
+"5f5793fee62a821f86c82c3b": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0011\",\"SHP-0013\"]},{\"news_id\":\"NEWS-007\",\"shipment_ids\":[\"SHP-0017\",\"SHP-0021\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 192,
+"out": 195
+}
+},
+"5fba66d11d0e384e05f2e7a7": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0017\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 523,
+"out": 113
+}
+},
+"60dcb8c023160e9541d58154": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0011\", \"SHP-0012\", \"SHP-0017\"]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 243,
+"out": 106
+}
+},
+"61e806ed5791ce7541d52ec2": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0011\", \"SHP-0012\", \"SHP-0017\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0024\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 243,
+"out": 78
+}
+},
+"6445d3005923aef73ab349e4": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0011\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 551,
+"out": 93
+}
+},
+"64d2f57ac4ac5a9f8b21db40": {
+"content": "{\n  \"answer\": [\n    {\"a_id\": \"AX-003\", \"b_tags\": [\"codex\", \"folio\", \"poetry\", \"score\"]},\n    {\"a_id\": \"AX-006\", \"b_tags\": [\"essay\", \"manual\", \"poetry\", \"quire\"]},\n    {\"a_id\": \"AX-008\", \"b_tags\": [\"atlas\", \"poetry\", \"quire\", \"vellum\"]},\n    {\"a_id\": \"AX-010\", \"b_tags\": [\"fiction\", \"quire\", \"score\", \"scroll\"]},\n    {\"a_id\": \"AX-011\", \"b_tags\": [\"codex\", \"folio\", \"poetry\", \"scroll\"]},\n    {\"a_id\": \"AX-017\", \"b_tags\": [\"atlas\", \"drama\", \"poetry\", \"vellum\"]},\n    {\"a_id\": \"AX-018\", \"b_tags\": [\"codex\", \"quire\", \"score\", \"scroll\"]},\n    {\"a_id\": \"AX-020\", \"b_tags\": [\"codex\", \"quire\", \"score\", \"scroll\"]},\n    {\"a_id\": \"AX-021\", \"b_tags\": [\"codex\", \"folio\", \"score\", \"vellum\"]},\n    {\"a_id\": \"AX-022\", \"b_tags\": [\"atlas\", \"poetry\", \"score\", \"vellum\"]},\n    {\"a_id\": \"AX-024\", \"b_tags\": [\"fiction\", \"poetry\", \"quire\", \"vellum\"]}\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 484,
+"out": 349
+}
+},
+"64f44227ecf77197c2583140": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\"]}, {\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0004\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 578,
+"out": 60
+}
+},
+"6579597874ad6aaa6e5f6c0d": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0008\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 141,
+"out": 58
+}
+},
+"658dd9cee97e759fea1c1daf": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0024\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0011\"]}]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 210,
+"out": 56
+}
+},
+"65f84ab05c08b113bd675590": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0011\", \"SHP-0013\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0021\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 602,
+"out": 86
+}
+},
+"66e519f364e69b733d955d98": {
+"content": "{\"answer\": [{\"a_id\": \"AX-001\", \"b_tags\": [\"atlas\", \"manual\", \"folio\", \"fiction\"]}, {\"a_id\": \"AX-002\", \"b_tags\": [\"score\", \"atlas\", \"drama\", \"scroll\"]}, {\"a_id\": \"AX-003\", \"b_tags\": [\"score\", \"atlas\", \"fiction\", \"poetry\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"drama\", \"folio\", \"fiction\", \"codex\"]}, {\"a_id\": \"AX-006\", \"b_tags\": [\"score\", \"essay\", \"vellum\", \"codex\"]}, {\"a_id\": \"AX-007\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"codex\"]}, {\"a_id\": \"AX-008\", \"b_tags\": [\"atlas\", \"drama\", \"fiction\", \"poetry\"]}, {\"a_id\": \"AX-009\", \"b_tags\": [\"quire\", \"manual\", \"folio\", \"codex\"]}, {\"a_id\": \"AX-010\", \"b_tags\": [\"score\", \"drama\", \"manual\", \"poetry\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"quire\", \"score\", \"drama\", \"poetry\"]}, {\"a_id\": \"AX-012\", \"b_tags\": [\"score\", \"atlas\", \"essay\", \"poetry\"]}, {\"a_id\": \"AX-013\", \"b_tags\": [\"quire\", \"drama\", \"folio\", \"fiction\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"folio\", \"scroll\", \"fiction\", \"poetry\"]}, {\"a_id\": \"AX-015\", \"b_tags\": [\"score\", \"manual\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-016\", \"b_tags\": [\"drama\", \"manual\", \"folio\", \"fiction\"]}, {\"a_id\": \"AX-016\", \"b_tags\": [\"score\", \"essay\", \"vellum\", \"codex\"]}, {\"a_id\": \"AX-017\", \"b_tags\": [\"score\", \"essay\", \"vellum\", \"codex\"]}, {\"a_id\": \"AX-018\", \"b_tags\": [\"atlas\", \"manual\", \"folio\", \"poetry\"]}, {\"a_id\": \"AX-019\", \"b_tags\": [\"atlas\", \"essay\", \"drama\", \"scroll\"]}, {\"a_id\": \"AX-020\", \"b_tags\": [\"scroll\", \"vellum\", \"fiction\", \"poetry\"]}, {\"a_id\": \"AX-021\", \"b_tags\": [\"score\", \"manual\", \"scroll\", \"fiction\"]}, {\"a_id\": \"AX-022\", \"b_tags\": [\"quire\", \"drama\", \"vellum\", \"codex\"]}, {\"a_id\": \"AX-023\", \"b_tags\": [\"quire\", \"score\", \"essay\", \"drama\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"AX-004\", \"b_tags_id_004\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"tag_004\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"scroll\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"ved_004\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"atlas\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"folio\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 3554,
+"out": 1500
+}
+},
+"66e9cc1faf53e8f29d14de05": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0011\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0021\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 647,
+"out": 111
+}
+},
+"67880d7e0b4c8efe38c2c285": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-006\",\"shipment_ids\":[]},{\"news_id\":\"NEWS-004\",\"shipment_ids\":[]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0024\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0017\",\"SHP-0012\",\"SHP-0011\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 468,
+"out": 1662
+}
+},
+"67ddbabb12b7d935b7045dd8": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0011\", \"SHP-0013\"]\n    },\n    {\n      \"news_id\": \"NEWS-007\",\n      \"shipment_ids\": [\"SHP-0017\", \"SHP-0021\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 231,
+"out": 97
+}
+},
+"6812325d24fab5c16668a4b7": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0011\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 558,
+"out": 124
+}
+},
+"688c2dcea80afaf5fe594a56": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0017\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 184,
+"out": 42
+}
+},
+"69e8623f6e273cf9f0ea73d9": {
+"content": "{\"answer\": [{\"a_id\": \"AX-001\", \"b_tags\": [\"quire\", \"score\", \"codex\", \"scroll\"]}, {\"a_id\": \"AX-003\", \"b_tags\": [\"score\", \"manual\", \"vellum\", \"poetry\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"score\", \"fiction\", \"drama\", \"manual\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"quire\", \"fiction\", \"vellum\", \"poetry\"]}, {\"a_id\": \"AX-006\", \"b_tags\": [\"quire\", \"score\", \"drama\", \"atlas\"]}, {\"a_id\": \"AX-007\", \"b_tags\": [\"quire\", \"score\", \"folio\", \"fiction\"]}, {\"a_id\": \"AX-008\", \"b_tags\": [\"folio\", \"atlas\", \"essay\", \"vellum\"]}, {\"a_id\": \"AX-009\", \"b_tags\": [\"score\", \"atlas\", \"vellum\", \"poetry\"]}, {\"a_id\": \"AX-010\", \"b_tags\": [\"score\", \"scroll\", \"vellum\", \"poetry\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"score\", \"fiction\", \"drama\", \"essay\"]}, {\"a_id\": \"AX-012\", \"b_tags\": [\"quire\", \"fiction\", \"drama\", \"scroll\"]}, {\"a_id\": \"AX-013\", \"b_tags\": [\"score\", \"codex\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"fiction\", \"drama\", \"scroll\", \"poetry\"]}, {\"a_id\": \"AX-015\", \"b_tags\": [\"quire\", \"folio\", \"fiction\", \"scroll\"]}, {\"a_id\": \"AX-016\", \"b_tags\": [\"quire\", \"score\", \"codex\", \"scroll\"]}, {\"a_id\": \"AX-017\", \"b_tags\": [\"score\", \"folio\", \"manual\", \"poetry\"]}, {\"a_id\": \"AX-018\", \"b_tags\": [\"quire\", \"folio\", \"scroll\", \"poetry\"]}, {\"a_id\": \"AX-019\", \"b_tags\": [\"drama\", \"atlas\", \"vellum\", \"poetry\"]}, {\"a_id\": \"AX-020\", \"b_tags\": [\"folio\", \"atlas\", \"vellum\", \"poetry\"]}, {\"a_id\": \"AX-021\", \"b_tags\": [\"codex\", \"folio\", \"scroll\", \"poetry\"]}, {\"a_id\": \"AX-022\", \"b_tags\": [\"quire\", \"fiction\", \"drama\", \"vellum\"]}, {\"a_id\": \"AX-023\", \"b_tags\": [\"quire\", \"drama\", \"manual\", \"poetry\"]}, {\"a_id\": \"AX-024\", \"b_tags\": [\"folio\", \"manual\", \"atlas\", \"poetry\"]}, {\"a_id\": \"AX-025\", \"b_tags\": [\"quire\", \"manual\", \"atlas\", \"poetry\"]}, {\"a_id\": \"AX-026\", \"b_tags\": [\"quire\", \"fiction\", \"atlas\", \"poetry\"]}, {\"a_id\": \"AX-027\", \"b_tags\": [\"score\", \"codex\", \"folio\", \"poetry\"]}, {\"a_id\": \"000\", \"b_tags\": [\"folio\", \"fiction\", \"drama\", \"scroll\"]}, {\"a_id\": \"AX-000\", \"b_tags\": [\"folio\", \"fiction\", \"drama\", \"scroll\"]}, {\"a_id\": \"AX-028\", \"b_tags\": [\"quire\", \"manual\", \"essay\", \"poetry\"]}, {\"a_id\": \"AX-029\", \"b_tags\": [\"quire\", \"score\", \"fiction\", \"scroll\"]}, {\"a_id\": \"AX-030\", \"b_tags\": [\"fiction\", \"drama\", \"vellum\", \"poetry\"]}, {\"a_id\": \"AX-031\", \"b_tags\": [\"scroll\", \"manual\", \"vellum\", \"poetry\"]}, {\"a_id\": \"AX-032\", \"b_tags\": [\"quire\", \"atlas\", \"vellum\", \"poetry\"]}, {\"a_id\": \"AX-033\", \"b_tags\": [\"quire\", \"folio\", \"scroll\", \"essay\"]}, {\"a_id\": \"AX-034\", \"b_tags\": [\"fiction\", \"manual\", \"atlas\", \"vellum\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 3508,
+"out": 1050
+}
+},
+"6a385a3ae271f83f6439ba12": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0017\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 495,
+"out": 70
+}
+},
+"6a87158d0f6dd64a7a29d7c5": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0017\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 164,
+"out": 33
+}
+},
+"6aa965704f1780798fbb66e7": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0017\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": []\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 499,
+"out": 71
+}
+},
+"6ac9467f48e3b09b8923d54d": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0011\", \"SHP-0013\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 647,
+"out": 59
+}
+},
+"6e785e2a4252d38b824b09b2": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0006\",\n        \"SHP-0014\",\n        \"SHP-0019\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 673,
+"out": 79
+}
+},
+"6f517816f87f23c712c8bd44": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-006\",\"shipment_ids\":[]},{\"news_id\":\"NEWS-004\",\"shipment_ids\":[]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0024\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0012\",\"SHP-0011\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 559,
+"out": 1214
+}
+},
+"6f9399afc5cb173adb6ff6c0": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0007\",\"SHP-0011\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0023\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 182,
+"out": 187
+}
+},
+"6fa0ba55433f75e6c1cbb3f8": {
+"content": "{\"answer\": [{\"news_id\": \"N1\", \"shipment_ids\": [\"S1\", \"S2\", \"S3\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 271,
+"out": 33
+}
+},
+"6fcd3f023a232f5ed1171ea1": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0004\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0008\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 595,
+"out": 94
+}
+},
+"70ac4244955e93edbb1712ae": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0017\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 170,
+"out": 49
+}
+},
+"71636f9e61f6a676087935bb": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 420,
+"out": 986
+}
+},
+"73001a2b6993980e4bb70841": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0016\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 171,
+"out": 49
+}
+},
+"7396ab6bfdbe6e33cef53eea": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0012\", \"SHP-0011\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 635,
+"out": 79
+}
+},
+"75f0d83046781e0f6ef95799": {
+"content": "{\"answer\": [\n  {\n    \"news_id\": \"NEWS-001\",\n    \"shipment_ids\": [\n      \"SHP-0020\"\n    ]\n  },\n  {\n    \"news_id\": \"NEWS-002\",\n    \"shipment_ids\": [\n      \"SHP-0008\",\n      \"SHP-0016\"\n    ]\n  }\n]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 513,
+"out": 99
+}
+},
+"76583a9c923521ef82b2a311": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0017\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0022\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 235,
+"out": 111
+}
+},
+"765ebc72888e19377b5f1194": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0011\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0017\",\"SHP-0021\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 490,
+"out": 1157
+}
+},
+"7b751f51150015e24d5d3145": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0011\", \"SHP-0012\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 526,
+"out": 79
+}
+},
+"7b84a31c123453028a892d7c": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0011\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0023\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 526,
+"out": 70
+}
+},
+"7b8dd83f54395f9a0669b9f3": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0024\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0011\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 183,
+"out": 117
+}
+},
+"7dcb2446c776cad856117b1d": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0011\", \"SHP-0013\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"延误运单=SHP-0017,SHP-0021\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 251,
+"out": 99
+}
+},
+"7e69df7a83b7bea3a57e88e9": {
+"content": "{\"answer\": [{\"a_id\": \"AX-000\", \"b_tags\": [\"drama\", \"essay\", \"poetry\", \"scroll\"]}, {\"a_id\": \"AX-008\", \"b_tags\": [\"drama\", \"folio\", \"poetry\", \"scroll\"]}, {\"a_id\": \"AX-010\", \"b_tags\": [\"atlas\", \"codex\", \"fiction\", \"folio\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"essay\", \"manual\", \"quire\", \"score\"]}, {\"a_id\": \"AX-012\", \"b_tags\": [\"atlas\", \"folio\", \"poetry\", \"quire\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"codex\", \"fiction\", \"folio\", \"vellum\"]}, {\"a_id\": \"AX-020\", \"b_tags\": [\"essay\", \"poetry\", \"quire\", \"score\"]}, {\"a_id\": \"axis-021\", \"b_tags\": [\"fiction\", \"score\", \"scroll\", \"vellum\"]}, {\"a_id\": \"AX-022\", \"b_tags\": [\"codex\", \"drama\", \"quire\", \"scroll\"]}, {\"a_id\": \"AX-023\", \"b_tags\": [\"atlas\", \"essay\", \"manual\", \"score\"]}, {\"a_id\": \"AX-025\", \"b_tags\": [\"codex\", \"fiction\", \"manual\", \"quire\"]}, {\"a_id\": \"AX-026\", \"b_tags\": [\"atlas\", \"fiction\", \"manual\", \"score\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 494,
+"out": 361
+}
+},
+"7fb2dbd5321b15d50d727cba": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0023\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0007\",\n        \"SHP-0011\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 209,
+"out": 105
+}
+},
+"808b32b8e33cdd92587d0ada": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0015\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0006\",\"SHP-0014\",\"SHP-0019\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 216,
+"out": 62
+}
+},
+"80985488e0790be95212df1b": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0011\",\"SHP-0013\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0017\",\"SHP-0021\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 192,
+"out": 213
+}
+},
+"8122e8da62faa49966cee431": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\":\n      [\"SHP-0011\"]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 236,
+"out": 99
+}
+},
+"8190907e4905cf993c9f745d": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0011\", \"SHP-0012\", \"SHP-0017\"]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 243,
+"out": 106
+}
+},
+"81da459fdf0211de6b5795cd": {
+"content": "{\n    \"answer\": []\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 3528,
+"out": 8
+}
+},
+"82b21335e0a93be59da0d845": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0011\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0021\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 579,
+"out": 79
+}
+},
+"82d52dd660ad9a9dfc2446a7": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0011\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0023\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 566,
+"out": 46
+}
+},
+"83b5d7a03a1a372ee6c10950": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0011\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0024\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 576,
+"out": 68
+}
+},
+"84f2632c93d0b49db3b2f418": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0020\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0016\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 525,
+"out": 79
+}
+},
+"851b976ce164f7a20a3a6d55": {
+"content": "{\n    \"answer\": []\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 3497,
+"out": 8
+}
+},
+"8554ddcc59646cc623c2bda7": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0004\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 617,
+"out": 68
+}
+},
+"8864a270acd45922446ced78": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0015\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0002\", \"SHP-0006\", \"SHP-0014\", \"SHP-0019\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 638,
+"out": 97
+}
+},
+"88ac23d7d09bc6ff5d43fd50": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0017\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0022\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 217,
+"out": 79
+}
+},
+"895bcb6f8f9081a1ce1e946a": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0015\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0002\",\n        \"SHP-0006\",\n        \"SHP-0014\",\n        \"SHP-0019\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 646,
+"out": 133
+}
+},
+"89cc18e9b9899a415cc8a34a": {
+"content": "{\n  \"answer\": [\n    {\"a_id\": \"AX-003\", \"b_tags\": [\"codex\", \"fiction\", \"poetry\", \"scroll\"]},\n    {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"codex\", \"folio\", \"poetry\"]},\n    {\"a_id\": \"AX-005\", \"b_tags\": [\"atlas\", \"poetry\", \"score\", \"vellum\"]},\n    {\"a_id\": \"AX-007\", \"b_tags\": [\"atlas\", \"folio\", \"poetry\", \"quire\"]},\n    {\"a_id\": \"AX-009\", \"b_tags\": [\"essay\", \"fiction\", \"poetry\", \"scroll\"]},\n    {\"a_id\": \"AX-010\", \"b_tags\": [\"atlas\", \"manual\", \"score\", \"scroll\"]},\n    {\"a_id\": \"AX-011\", \"b_tags\": [\"atlas\", \"essay\", \"manual\", \"score\"]},\n    {\"a_id\": \"AX-012\", \"b_tags\": [\"codex\", \"essay\", \"fiction\", \"manual\"]},\n    {\"a_id\": \"AX-016\", \"b_tags\": [\"essay\", \"folio\", \"manual\", \"scroll\"]},\n    {\"a_id\": \"AX-020\", \"b_tags\": [\"atlas\", \"folio\", \"manual\", \"score\"]},\n    {\"a_id\": \"AX-022\", \"b_tags\": [\"essay\", \"poetry\", \"quire\", \"score\"]},\n    {\"a_id\": \"AX-023\", \"b_tags\": [\"atlas\", \"drama\", \"fiction\", \"scroll\"]}\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 507,
+"out": 375
+}
+},
+"8b6dc158a283b4d70871ef81": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0015\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0002\", \"SHP-0006\", \"SHP-0014\", \"SHP-0019\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 231,
+"out": 97
+}
+},
+"8b72b2978cccc271a599d71c": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0024\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0011\",\"SHP-0012\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 182,
+"out": 143
+}
+},
+"8d1c3b0c26221a37324a90ae": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 523,
+"out": 41
+}
+},
+"8f48438127f2e38d9faabe06": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0017\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 184,
+"out": 67
+}
+},
+"8f8203404a363cac462fe93b": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0015\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0002\", \"SHP-0006\", \"SHP-0014\", \"SHP-0019\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 580,
+"out": 97
+}
+},
+"8fdbd4201d5abeb9e0664346": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0024\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0011\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 203,
+"out": 46
+}
+},
+"90ebd7c24bbd45b32450b9c6": {
+"content": "{\n    \"answer\": []\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 3510,
+"out": 8
+}
+},
+"92a7a6768942efb372d6680d": {
+"content": "{\"answer\": [{\"a_id\": \"AX-003\", \"b_tags\": [\"codex\", \"fiction\", \"poetry\", \"scroll\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"codex\", \"folio\", \"poetry\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"atlas\", \"poetry\", \"score\", \"vellum\"]}, {\"a_id\": \"AX-007\", \"b_tags\": [\"atlas\", \"folio\", \"poetry\", \"quire\"]}, {\"a_id\": \"shared_id\", \"b_tags\": [\"essay\", \"fiction\", \"poetry\", \"scroll\"]}, {\"a_id\": \"AX-010\", \"b_tags\": [\"atlas\", \"manual\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-011\", \"b_tags\":\n    [\"atlas\", \"essay\", \"manual\", \"score\"]}, {\"a_id\": \"AX-012\", \"b_tags\": [\"codex\", \"essay\", \"fiction\", \"manual\"]}, {\"a_id\": \"AX-016\", \"b_tags\": [\"atlas\", \"folio\", \"manual\", \"scroll\"]}, {\"a_id\": \"AX-020\", \"b_tags\": [\"atlas\", \"folio\", \"manual\", \"score\"]}, {\"a_id\": \"AX-022\", \"b_tags\": [\"essay\", \"poetry\", \"quire\", \"score\"]}, {\"a_id\": \"AX-023\", \"b_tags\": [\"atlas\", \"drama\", \"fiction\", \"scroll\"]}\n    ]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 492,
+"out": 368
+}
+},
+"931d85016c1ebc210df6fd04": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0015\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0006\",\"SHP-0014\",\"SHP-0019\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 187,
+"out": 204
+}
+},
+"93dfd83377d18468a78cf94c": {
+"content": "{\"answer\": [{\"a_id\": \"AX-000\", \"b_tags\": [\"atlas\", \"codex\", \"essay\", \"vellum\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"codex\", \"essay\", \"folio\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"atlas\", \"drama\", \"manual\", \"scroll\"]}, {\"a_id\": \"AX-007\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"score\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"atlas\", \"drama\", \"folio\", \"manual\", \"vellum\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"AX-014\", \"codex\", \"drama\", \"poetry\", \"vellum\"]}, {\"a_id\": \"AX-016\", \"b_tags\": [\"atlas\", \"6004\", \"manual\", \"score\"]}, {\"a_id\": \"AX-018\", \"b_tags\": [\"codex\", \"poetry\", \"score\", \"vellum\"]}, {\"a_id\": \"AX-020\", \"b_tags\": [\"codex\", \"essay\", \"fiction\", \"vellum\"]}, {\"a_id\": \"AX-024\", \"b_tags\": [\"codex\", \"manual\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-027\", \"b_tags\": [\"essay\", \"fiction\", \"folio\", \"poetry\"]}, {\"a_id\": \"AX-029\", \"b_tags\": [\"drama\", \"essay\", \"poetry\", \"scroll\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 499,
+"out": 386
+}
+},
+"941fdd504031130bcfa4c6b2": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0024\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0011\",\"SHP-0012\",\"SHP-0017\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 187,
+"out": 145
+}
+},
+"94b6e80092c7f359d4a65424": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0011\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0023\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 554,
+"out": 67
+}
+},
+"951b5f80e2896767be316797": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0020\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0016\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 236,
+"out": 69
+}
+},
+"9520acc3e68d096542da1d3c": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0021\",\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0004\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 579,
+"out": 135
+}
+},
+"98030be41e8283df543fc306": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0011\",\n        \"SHP-0013\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-007\",\n      \"shipment_ids\": [\n        \"SHP-0017\",\n        \"SHP-0021\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 251,
+"out": 133
+}
+},
+"988d21c321462f892b48bc7e": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0015\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0006\",\n        \"SHP-0014\",\n        \"SHP-0019\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 674,
+"out": 116
+}
+},
+"99dae6120814cd123781d044": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0015\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0002\",\"SHP-0014\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 552,
+"out": 1903
+}
+},
+"9a188a93e2b1d4e493f5748d": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0011\", \"SHP-0012\", \"SHP-0017\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 224,
+"out": 88
+}
+},
+"9a26d9a1de44f86d293acf47": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0011\"]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 228,
+"out": 89
+}
+},
+"9a7d011020d6ae2a58e1fd5b": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0017\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 170,
+"out": 49
+}
+},
+"9b1ee3b1d3dc59e3fbd3deab": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0017\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 184,
+"out": 67
+}
+},
+"9b996e526e83942da970f27b": {
+"content": "{\n  \"answer\": [\n    {\"a_id\": \"AX-000\", \"b_tags\": [\"atlas\", \"poetry\", \"score\", \"scroll\"]},\n    {\"a_id\": \"AX-001\", \"b_tags\": [\"atlas\", \"codex\", \"folio\", \"score\"]},\n    {\"a_id\": \"AX-002\", \"b_tags\": [\"drama\", \"fiction\", \"quire\", \"vellum\"]},\n    {\"a_id\": \"AX-008\", \"b_tags\": [\"codex\", \"folio\", \"poetry\", \"quire\"]},\n    {\"a_id\": \"AX-011\", \"b_tags\": [\"codex\", \"fiction\", \"scroll\", \"vellum\"]},\n    {\"a_id\": \"AX-014\", \"b_tags\": [\"essay\", \"folio\", \"scroll\", \"vellum\"]},\n    {\"a_id\": \"AX-015\", \"b_tags\": [\"codex\", \"manual\", \"quire\", \"score\"]},\n    {\"a_id\": \"AX-016\", \"b_tags\": [\"fiction\", \"score\", \"scroll\", \"vellum\"]},\n    {\"a_id\": \"AX-017\", \"b_tags\": [\"essay\", \"folio\", \"quire\", \"score\"]},\n    {\"a_id\": \"AX-019\", \"b_tags\": [\"poetry\", \"quire\", \"scroll\", \"vellum\"]},\n    {\"a_id\": \"AX-024\", \"b_tags\": [\"atlas\", \"essay\", \"folio\", \"manual\"]},\n    {\"a_id\": \"AX-031\", \"b_tags\": [\"codex\", \"drama\", \"fiction\", \"vellum\"]}\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 507,
+"out": 376
+}
+},
+"9c7272833b0b2cf88879a6b8": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0015\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0002\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 552,
+"out": 1074
+}
+},
+"9c793436a01bab57af767d87": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0015\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0002\", \"SHP-0006\", \"SHP-0014\", \"SHP-0019\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 638,
+"out": 97
+}
+},
+"9d6d492dcda131830099ab0e": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0011\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0023\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 589,
+"out": 67
+}
+},
+"9da8cd2c01febf44d763dba5": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0020\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0016\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 218,
+"out": 79
+}
+},
+"9dde04f39eab3f95767d6180": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0017\", \"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0011\", \"SHP-0012\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 554,
+"out": 88
+}
+},
+"a08c247f5691cfbbb2a5d665": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0016\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 616,
+"out": 42
+}
+},
+"a35d3ee72b30b38a0d16998f": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-003\",\"shipment_ids\":[]},{\"news_id\":\"NEWS-004\",\"shipment_ids\":[]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0021\",\"SHP-0024\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0004\"]},{\"news_id\":\"NEWS-006\",\"shipment_ids\":[]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 468,
+"out": 1382
+}
+},
+"a3e378559d764a4371756e94": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0011\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0023\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 588,
+"out": 68
+}
+},
+"a4ee4477c5d07feaadf40f62": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0011\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0021\",\"SHP-0017\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 554,
+"out": 1478
+}
+},
+"a60754d1204b93071d6c6651": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0022\"]}, {\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 548,
+"out": 60
+}
+},
+"a75fefc55d0360ce2f9a485a": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0011\", \"SHP-0012\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 217,
+"out": 79
+}
+},
+"a85521f643a858c3f4447953": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0015\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0002\", \"SHP-0014\", \"SHP-0019\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 647,
+"out": 86
+}
+},
+"a95e59ccb9a675eabf2bb2f3": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"N1\",\n      \"shipment_ids\": [\"S1\", \"S2\", \"S3\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 257,
+"out": 40
+}
+},
+"a9a48967fb87b9fa97a56a3f": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-004\",\n      \"shipment_ids\": []\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0011\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0021\"]\n    }\n  ]\n}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 490,
+"out": 1345
+}
+},
+"a9e6e146d5796f61ee0912ea": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0011\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0023\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 517,
+"out": 47
+}
+},
+"aa231276eeb12872a2e6811c": {
+"content": "{\"answer\": [\n  {\n    \"news_id\": \"NEWS-001\",\n    \"shipment_ids\": [\n      \"SHP-0015\"\n    ]\n  },\n  {\n    \"news_id\": \"NEWS-002\",\n    \"shipment_ids\": [\n      \"SHP-0002\",\n      \"SHP-0006\",\n      \"SHP-0014\",\n      \"SHP-0019\"\n    ]\n  }\n]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 630,
+"out": 120
+}
+},
+"ab45741e09257ddbce1f62b6": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0020\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0016\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 183,
+"out": 177
+}
+},
+"ac2484cac581a4e1fed68ab6": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0012\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 633,
+"out": 113
+}
+},
+"ac4f4ce2ee7b9e2676e488e5": {
+"content": "{\"answer\": [{\"a_id\": \"AX-001\", \"b_tags\": [\"quire\", \"folio\", \"drama\", \"poetry\"]}, {\"a_id\": \"AX-002\", \"b_tags\": [\"quire\", \"drama\", \"atlas\", \"codex\"]}, {\"a_id\": \"AX-003\", \"b_tags\": [\"manual\", \"quire\", \"score\", \"codex\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"quire\", \"poetry\", \"score\", \"codex\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"manual\", \"vellum\", \"poetry\", \"atlas\"]}, {\"a_id\": \"AX-006\", \"b_tags\": [\"drama\", \"vellum\", \"score\", \"codex\"]}, {\"a_id\": \"AX-007\", \"b_tags\": [\"manual\", \"poetry\", \"score\", \"codex\"]}, {\"a_id\": \"AX-008\", \"b_tags\": [\"quire\", \"essay\", \"fiction\", \"codex\"]}, {\"a_id\": \"AX-009\", \"b_tags\": [\"manual\", \"drama\", \"atlas\", \"codex\"]}, {\"a_id\": \"AX-010\", \"b_tags\": [\"manual\", \"quire\", \"poetry\", \"codex\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"manual\", \"drama\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-012\", \"b_tags\": [\"manual\", \"scroll\", \"essay\", \"poetry\"]}, {\"a_id\": \"AX-013\", \"b_tags\": [\"quire\", \"essay\", \"drama\", \"vellum\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"manual\", \"quire\", \"atlas\", \"fiction\"]}, {\"a_id\": \"AX-015\", \"b_tags\": [\"manual\", \"scroll\", \"drama\", \"poetry\"]}, {\"a_id\": \"AX-016\", \"b_tags\": [\"manual\", \"scroll\", \"quire\", \"codex\"]}, {\"a_id\": \"AX-001\", \"b_tags\": [\"quire\", \"vellum\", \"score\", \"fiction\"]}, {\"a_id\": \"AX-002\", \"b_tags\": [\"quire\", \"drama\", \"atlas\", \"codex\"]}, {\"a_id\": \"AX-003\", \"b_tags\": [\"manual\", \"quire\", \"score\", \"codex\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"quire\", \"poetry\", \"score\", \"codex\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"manual\", \"vellum\", \"poetry\", \"atlas\"]}, {\"a_id\": \"AX-006\", \"b_tags\": [\"drama\", \"vellum\", \"score\", \"codex\"]}, {\"a_id\": \"AX-007\", \"b_tags\": [\"manual\", \"poetry\", \"score\", \"codex\"]}, {\"a_id\": \"AX-008\", \"b_tags\": [\"quire\", \"essay\", \"fiction\", \"codex\"]}, {\"a_id\": \"AX-009\", \"b_tags\": [\"manual\", \"drama\", \"atlas\", \"codex\"]}, {\"a_id\": \"AX-001\", \"b_tags\": [\"manual\", \"quire\", \"poetry\", \"codex\"]}, {\"a_id\": \"AX-002\", \"b_tags\": [\"manual\", \"quire\", \"poetry\", \"codex\"]}, {\"a_id\": \"AX-003\", \"b_tags\": [\"manual\", \"drama\", \"vellum\", \"fiction\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"manual\", \"scroll\", \"essay\", \"poetry\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"quire\", \"essay\", \"drama\", \"vellum\"]}, {\"a_id\": \"AX-006\", \"b_tags\": [\"manual\", \"quire\", \"atlas\", \"fiction\"]}, {\"a_id\": \"AX-007\", \"b_tags\": [\"manual\", \"scroll\", \"drama\", \"poetry\"]}, {\"a_id\": \"AX-008\", \"b_tags\": [\"manual\", \"scroll\", \"quire\", \"codex\"]}, {\"a_id\": \"AX-009\", \"b_tags\": [\"quire\", \"vellum\", \"score\", \"fiction\"]}, {\"a_id\": \"AX-010\", \"b_tags\": [\"essay\", \"vellum\", \"poetry\", \"atlas\"]}, {\"a_id\": \"AX-001\", \"b_tags\": [\"quire\", \"folio\", \"drama\", \"score\"]}, {\"a_id\": \"AX-002\", \"b_tags\": [\"drama\", \"vellum\", \"poetry\", \"atlas\"]}, {\"a_id\": \"AX-003\", \"b_tags\": [\"scroll\", \"drama\", \"score\", \"codex\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"quire\", \"essay\", \"vellum\", \"codex\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"vellum\", \"poetry\", \"fiction\", \"codex\"]}, {\"a_id\": \"AX-006\", \"b_tags\": [\"scroll\", \"essay\", \"poetry\", \"atlas\"]}, {\"a_id\": \"AX-007\", \"b_tags\": [\"scroll\", \"folio\", \"poetry\", \"fiction\"]}, {\"a_id\": \"AX-008\", \"b_tags\": [\"poetry\", \"score\", \"fiction\", \"codex\"]}, {\"a_id\": \"AX-009\", \"b_tags\": [\"scroll\", \"folio\", \"poetry\", \"score\"]}, {\"a_id\": \"AX-010\", \"b_tags\": [\"quire\", \"folio\", \"essay\", \"drama\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"quire\", \"vellum\", \"score\", \"fiction\"]}, {\"a_id\": \"AX-012\", \"b_tags\": [\"quire\", \"essay\", \"vellum\", \"codex\"]}, {\"a_id\": \"000\", \"b_tags\": [\"quire\", \"essay\", \"vellum\", \"codex\"]}, {\"a_id\": \"AX-013\", \"b_tags\": [\"vellum\", \"poetry\", \"fiction\", \"codex\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"scroll\", \"essay\", \"poetry\", \"atlas\"]}, {\"a_id",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 3534,
+"out": 1500
+}
+},
+"aef489b8a72c4f66999f3d3c": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0016\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 616,
+"out": 68
+}
+},
+"af64a7fc92c7e6518ff87796": {
+"content": "{\"answer\": [\n  {\n    \"news_id\": \"NEWS-001\",\n    \"shipment_ids\": [\n      \"SHP-0015\"\n    ]\n  },\n  {\n    \"news_id\": \"NEWS-002\",\n    \"shipment_ids\": [\n      \"SHP-0002\",\n      \"SHP-0006\",\n      \"SHP-0014\",\n      \"SHP-0019\"\n    ]\n  }\n]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 630,
+"out": 120
+}
+},
+"b1030faa9fb6f1516e314188": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0011\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0023\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 589,
+"out": 113
+}
+},
+"b16ffb93103c07521d52c350": {
+"content": "{\n  \"answer\": [\n    {\"a_id\":\"AX-000\",\"b_tags\":[\"atlas\",\"codex\",\"essay\",\"vellum\"]},\n    {\"a_id\":\"AX-004\",\"b_tags\":[\"atlas\",\"codex\",\"essay\",\"folio\"]},\n    {\"a_id\":\"AX-005\",\"b_tags\":[\"atlas\",\"drama\",\"manual\",\"scroll\"]},\n    {\"a_id\":\"AX-007\",\"b_tags\":[\"atlas\",\"fiction\",\"folio\",\"score\"]},\n    {\"a_id\":\"AX-011\",\"b_tags\":[\"drama\",\"folio\",\"manual\",\"vellum\"]},\n    {\"a_id\":\"AX-014\",\"b_tags\":[\"codex\",\"drama\",\"poetry\",\"vellum\"]},\n    {\"a_id\":\"AX-016\",\"b_tags\":[\"atlas\",\"fiction\",\"manual\",\"score\"]},\n    {\"a_id\":\"AX-018\",\"b_tags\":[\"codex\",\"poetry\",\"score\",\"vellum\"]},\n    {\"a_id\":\"AX-020\",\"b_tags\":[\"codex\",\"essay\",\"fiction\",\"vellum\"]},\n    {\"a_id\":\"AX-024\",\"b_tags\":[\"codex\",\"manual\",\"score\",\"scroll\"]},\n    {\"a_id\":\"AX-027\",\"b_tags\":[\"essay\",\"fiction\",\"folio\",\"poetry\"]},\n    {\"a_id\":\"AX-029\",\"b_tags\":[\"drama\",\"essay\",\"poetry\",\"scroll\"]}\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 510,
+"out": 309
+}
+},
+"b189f0c0de21209ec300557f": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0017\",\n        \"SHP-0012\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 579,
+"out": 124
+}
+},
+"b2d82a9f3e80abdf0b199b3f": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0011\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 516,
+"out": 93
+}
+},
+"b4e822b9b7424bbb3c81aa6f": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0017\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0022\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 182,
+"out": 96
+}
+},
+"b7238d861ef3d817e85fa194": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0017\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 521,
+"out": 50
+}
+},
+"b83b99b491668f6e73c63d05": {
+"content": "{\n  \"answer\": [\n    {\"a_id\": \"AX-002\", \"b_tags\": [\"atlas\", \"fiction\", \"manual\", \"quire\"]},\n    {\"a_id\": \"AX-003\", \"b_tags\": [\"fiction\", \"folio\", \"poetry\", \"scroll\"]},\n    {\"a_id\": \"AX-008\", \"b_tags\": [\"drama\", \"poetry\", \"score\", \"scroll\"]},\n    {\"a_id\": \"AX-010\", \"b_tags\": [\"codex\", \"manual\", \"poetry\", \"score\"]},\n    {\"a_id\": \"AX-011\", \"b_tags\": [\"folio\", \"poetry\", \"score\", \"scroll\"]},\n    {\"a_id\": \"AX-014\", \"b_tags\": [\"fiction\", \"quire\", \"score\", \"vellum\"]},\n    {\"a_id\": \"AX-015\", \"b_tags\": [\"atlas\", \"essay\", \"poetry\", \"scroll\"]},\n    {\"a_id\": \"AX-016\", \"b_tags\": [\"essay\", \"manual\", \"poetry\", \"scroll\"]},\n    {\"a_id\": \"AX-017\", \"b_tags\": [\"codex\", \"manual\", \"quire\", \"score\"]},\n    {\"a_id\": \"AX-018\", \"b_tags\": [\"atlas\", \"drama\", \"poetry\", \"vellum\"]},\n    {\"a_id\": \"AX-022\", \"b_tags\": [\"codex\", \"manual\", \"quire\", \"scroll\"]},\n    {\"a_id\": \"AX-024\", \"b_tags\": [\"atlas\", \"drama\", \"fiction\", \"vellum\"]},\n    {\"a_id\": \"AX-025\", \"b_tags\": [\"codex\", \"drama\", \"fiction\", \"poetry\"]},\n    {\"a_id\": \"AX-027\", \"b_tags\": [\"codex\", \"drama\", \"score\", \"vellum\"]},\n    {\"a_id\": \"AX-028\", \"b_tags\": [\"codex\", \"essay\", \"fiction\", \"quire\"]}\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 590,
+"out": 471
+}
+},
+"b878bb38e657f53065982283": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0021\",\"SHP-0024\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0004\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 188,
+"out": 134
+}
+},
+"baa367012669893a55c42dc2": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0011\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0023\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 498,
+"out": 1162
+}
+},
+"bad546c612af2855988a4f46": {
+"content": "{\n \"answer\": [\n  {\n   \"news_id\": \"NEWS-002\",\n   \"shipment_ids\": [\n    \"SHP-0008\",\n    \"SHP-0021\",\n    \"SHP-0024\"\n   ]\n  },\n  {\n   \"news_id\": \"NEWS-001\",\n   \"shipment_ids\": [\n    \"SHP-0004\"\n   ]\n  }\n ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 217,
+"out": 113
+}
+},
+"bc0a1d67a308b9272522eda7": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0011\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0017\", \"SHP-0021\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 640,
+"out": 88
+}
+},
+"bcc7304c96877587f0be53a9": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0011\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 602,
+"out": 67
+}
+},
+"be9d50b7f65bbb414d45ad00": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0011\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0023\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 514,
+"out": 94
+}
+},
+"c1ede327173b65e3c754b779": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0011\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0024\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 576,
+"out": 68
+}
+},
+"c3867ce89648944d610b4536": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0011\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 578,
+"out": 55
+}
+},
+"c4c3aebec9b503e31bd2c321": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0016\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 185,
+"out": 67
+}
+},
+"c54e326404d21a655bbd015d": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0024\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0017\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 542,
+"out": 46
+}
+},
+"c54ed2e720703eb4aa8407f3": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0016\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 623,
+"out": 68
+}
+},
+"c5abe7c40867b56209d0374d": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-0002\", \"shipment_ids\": [\"SHP-0008\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 177,
+"out": 42
+}
+},
+"c617d10854f0405c23257269": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0016\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 165,
+"out": 33
+}
+},
+"c854c9175b1522b5354c089c": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0021\",\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0004\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 578,
+"out": 135
+}
+},
+"c955fef28de053247f889cd4": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0015\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0002\",\n        \"SHP-0014\",\n        \"SHP-0006\",\n        \"SHP-0019\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 647,
+"out": 133
+}
+},
+"c9798e3d8f46213b23fc4304": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 589,
+"out": 33
+}
+},
+"c99d0be29441b1eb2d25362a": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0011\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0017\",\n        \"SHP-0021\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 569,
+"out": 115
+}
+},
+"c9b01fa2e2894b57bc612704": {
+"content": "{\n  \"answer\": [\n    {\"news_id\": \"NEWS-006\", \"shipment_ids\": []},\n    {\"news_id\": \"NEWS-004\", \"shipment_ids\": []},\n    {\"news_id\": \"NEWS-005\", \"shipment_ids\": []},\n    {\"news_id\": \"NEWS-001\", \"shipment_ids\": []},\n    {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0016\"]},\n    {\"news_id\": \"NEWS-007\", \"shipment_ids\": []},\n    {\"news_id\": \"NEWS-008\", \"shipment_ids\": []},\n    {\"news_id\": \"NEWS-003\", \"shipment_ids\": []}\n  ]\n}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 552,
+"out": 1963
+}
+},
+"cad30bb4f514087a76d60d07": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0011\",\n        \"SHP-0013\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0017\",\n        \"SHP-0021\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 251,
+"out": 133
+}
+},
+"cb3721c80bab20375f661161": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0024\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0011\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 178,
+"out": 163
+}
+},
+"ccc51d7dfce55463b67bf671": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0015\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0006\", \"SHP-0014\", \"SHP-0019\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 224,
+"out": 88
+}
+},
+"cd4b834510448830354431f1": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0011\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 576,
+"out": 100
+}
+},
+"cd8185046853450172f986d6": {
+"content": "{\"answer\": [{\"a_id\": \"AX-001\", \"b_tags\": [\"fiction\", \"quire\", \"folio\", \"poetry\"]}, {\"a_id\": \"AX-002\", \"b_tags\": [\"fiction\", \"vellum\", \"score\", \"folio\"]}, {\"a_id\": \"AX-003\", \"b_tags\": [\"fiction\", \"vellum\", \"drama\", \"quire\"]}, {\"a_id\": \"AX-004\", \"b_tags\": [\"scroll\", \"codex\", \"drama\", \"quire\"]}, {\"a_id\": \"AX-005\", \"b_tags\": [\"codex\", \"score\", \"drama\", \"poetry\"]}, {\"a_id\": \"AX-006\", \"b_tags\": [\"codex\", \"atlas\", \"folio\", \"poetry\"]}, {\"a_id\": \"AX-007\", \"b_tags\": [\"manual\", \"atlas\", \"score\", \"folio\"]}, {\"a_id\": \"AX-008\", \"b_tags\": [\"manual\", \"essay\", \"atlas\", \"score\"]}, {\"a_id\": \"AX-009\", \"b_tags\": [\"fiction\", \"scroll\", \"atlas\", \"drama\"]}, {\"a_id\": \"AX-010\", \"b_tags\": [\"scroll\", \"manual\", \"atlas\", \"score\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"fiction\", \"scroll\", \"codex\", \"poetry\"]}, {\"a_id\": \"AX-012\", \"b_tags\": [\"atlas\", \"quire\", \"folio\", \"poetry\"]}, {\"a_id\": \"000\", \"b_tags\": [\"codex\", \"score\", \"quire\", \"folio\"]}, {\"a_id\": \"AX-013\", \"b_tags\": [\"scroll\", \"essay\", \"vellum\", \"codex\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"manual\", \"vellum\", \"drama\", \"folio\"]}, {\"a_id\": \"000\", \"b_tags\": [\"fiction\", \"scroll\", \"essay\", \"poetry\"]}, {\"a_id\": \"AX-015\", \"b_tags\": [\"fiction\", \"scroll\", \"essay\", \"poetry\"]}, {\"a_id\": \"AX-016\", \"b_tags\": [\"vellum\", \"score\", \"drama\", \"poetry\"]}, {\"a_id\": \"AX-017\", \"b_tags\": [\"fiction\", \"manual\", \"vellum\", \"score\"]}, {\"a_id\": \"AX-018\", \"b_tags\": [\"fiction\", \"scroll\", \"manual\", \"atlas\"]}, {\"a_id\": \"AX-019\", \"b_tags\": [\"vellum\", \"atlas\", \"score\", \"poetry\"]}, {\"a_id\": \"AX-020\", \"b_tags\": [\"scroll\", \"essay\", \"score\", \"quire\"]}, {\"a_id\": \"AX-021\", \"b_tags\": [\"essay\", \"atlas\", \"drama\", \"quire\"]}, {\"a_id\": \"AX-022\", \"b_tags\": [\"codex\", \"atlas\", \"score\", \"drama\"]}, {\"a_id\": \"AX-023\", \"b_tags\": [\"scroll\", \"manual\", \"essay\", \"folio\"]}, {\"a_id\": \"AX-024\", \"b_tags\": [\"fiction\", \"manual\", \"essay\", \"codex\"]}, {\"a_id\": \"AX-025\", \"b_tags\": [ \"fiction\", \"scroll\", \"codex\", \"poetry\"]}, {\"a_id\": \"AX-026\", \"b_tags\": [\"codex\", \"drama\", \"quire\", \"poetry\"]}, {\"a_id\": \"AX-027\", \"b_tags\": [\"vellum\", \"atlas\", \"drama\", \"poetry\"]}, {\"a_id\": \"AX-028\", \"b_tags\": [\"essay\", \"score\", \"quire\", \"poetry\"]}, {\"a_id\": \"AX-029\", \"b_tags\": [\"vellum\", \"codex\", \"score\", \"poetry\"]}, {\"a_id\": \"AX-030\", \"b_tags\": [\"scroll\", \"essay\", \"codex\", \"poetry\"]}, {\"a_id\": \"AX-000\", \"b_tags\": [\"codex\", \"score\", \"quire\", \"folio\"]}, {\"a_id\": \"AX-018\", \"b_tags\": [\"fiction\", \"scroll\", \"manual\", \"atlas\"]}, {\"a_id\": \"AX-020\", \"b_tags\": [\"scroll\", \"essay\", \"score\", \"quire\"]}, {\"a_id\": \"AX-021\", \"b_tags\": [\"essay\", \"atlas\", \"drama\", \"quire\"]}, {\"a_id\": \"AX-022\", \"b_tags\": [\"codex\", \"atlas\", \"score\", \"drama\"]}, {\"a_id\": \"AX-023\", \"b_tags\": [\"scroll\", \"manual\", \"essay\", \"folio\"]}, {\"a_id\": \"AX-024\", \"b_tags\": [\"fiction\", \"manual\", \"essay\", \"codex\"]}, {\"a_id\": \"AX-025\", \"b_tags\": [\"fiction\", \"scroll\", \"codex\", \"poetry\"]}, {\"a_id\": \"AX-026\", \"b_tags\": [\"codex\", \"drama\", \"quire\", \"poetry\"]}, {\"a_id\": \"AX-027\", \"b_tags\": [\"vielum\", \"atlas\", \"drama\", \"poetry\"]}, {\"a_id\": \"AX-028\", \"b_tags\": [\"essay\", \"score\", \"quire\", \"poetry\"]}, {\"a_id\": \"AX-000\", \"b_tags\": [\"codex\", \"score\", \"quire\", \"folio\"]}, {\"a_id\": \"AX-000\", \"b_tags\": [\"codex\", \"score\", \"quire\", \"folio\"]}, {\"a_id\": \"AX-000\", \"b_tags\": [\"codex\", \"score\", \"quire\", \"folio\"]}, {\"a_id\": \"AX-000\", \"b_tags\": [\"codex\", \"score\", \"quire\", \"scroll\"]}, {\"a_id\": \"AX-000\", \"b_tags\": [\"codex\", \"score\", \"quire\", \"scroll\"]}, {\"a_id\": \"AX-000\", \"b_tags\": [\"codex\", \"score\", \"quire\", \"scroll\"]}, {\"a_id\": \"AX-000\", \"b_tags\": [\"codex\", \"score\", \"quire\", \"scroll\"]}, {\"a_id\": \"AX-000\", \"",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 3530,
+"out": 1500
+}
+},
+"ce05c8f20a0b81f8708b0763": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0014\", \"SHP-0019\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 673,
+"out": 42
+}
+},
+"cea09d1b373058f8350424fc": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0016\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 146,
+"out": 67
+}
+},
+"cec68432cae9915846504a34": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0004\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0021\", \"SHP-0024\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 554,
+"out": 88
+}
+},
+"cfcf72e7db6f1fcb8a6431bd": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0017\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0011\", \"SHP-0012\", \"SHP-0017\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 553,
+"out": 88
+}
+},
+"d00e6ba966cdf77466e7ae40": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0017\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\"]},{\"news_id\":\"NEWS-008\",\"shipment_ids\":[\"SHP-0008\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 486,
+"out": 67
+}
+},
+"d1290a88a7122617be90f93d": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0015\"]}, {\"news_id\": \"NEWS-0002\", \"shipment_ids\": [\"SHP-0006\", \"SHP-0014\", \"SHP-0019\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 243,
+"out": 87
+}
+},
+"d1bf540d6eb4370c794778d4": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0017\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 164,
+"out": 33
+}
+},
+"d4590974dad11191e7b9cbc8": {
+"content": "{\"answer\":[\n  {\"news_id\":\"NEWS-003\",\"shipment_ids\":[]},\n  {\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0011\"]},\n  {\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0023\"]},\n  {\"news_id\":\"NEWS-007\",\"shipment_ids\":[]},\n  {\"news_id\":\"NEWS-006\",\"shipment_ids\":[]},\n  {\"news_id\":\"NEWS-008\",\"shipment_ids\":[]}\n]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 498,
+"out": 1859
+}
+},
+"d5777e323609202aea246d83": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0023\"]}, {\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0007\", \"SHP-0011\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 235,
+"out": 69
+}
+},
+"d6163e8224629876d5d52135": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 482,
+"out": 54
+}
+},
+"d7f465f469dddcd0458124d9": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": []}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0016\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 616,
+"out": 55
+}
+},
+"d822c058f42ef09c8acd422e": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0011\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0023\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 529,
+"out": 70
+}
+},
+"d8821505f054166b0c02b53e": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0024\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0011\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 228,
+"out": 60
+}
+},
+"d97de5100fdf5b75826f0295": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0022\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0017\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 523,
+"out": 79
+}
+},
+"db37746f76da131965df825c": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0007\", \"SHP-0011\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0023\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 217,
+"out": 79
+}
+},
+"dc42aa1a2173932e95247648": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": []\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 514,
+"out": 79
+}
+},
+"de040b4108db64ae162b4934": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0016\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 612,
+"out": 49
+}
+},
+"dfdafdf1d548c71469a05083": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0024\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0011\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 489,
+"out": 915
+}
+},
+"e14ffef878e185bd523552dd": {
+"content": "{\n  \"answer\": [\n    {\"a_id\": \"AX-001\", \"b_tags\": [\"fiction\", \"manual\", \"score\", \"scroll\"]},\n    {\"a_id\": \"AX-002\", \"b_tags\": [\"drama\", \"poetry\", \"quire\", \"score\"]},\n    {\"a_id\": \"AX-004\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"vellum\"]},\n    {\"a_id\": \"AX-005\", \"b_tags\": [\"atlas\", \"fiction\", \"poetry\", \"scroll\"]},\n    {\"a_id\": \"AX-006\", \"b_tags\": [\"atlas\", \"fiction\", \"folio\", \"manual\"]},\n    {\"a_id\": \"AX-011\", \"b_tags\": [\"codex\", \"drama\", \"quire\", \"vellum\"]},\n    {\"a_id\": \"AX-012\", \"b_tags\": [\"codex\", \"drama\", \"folio\", \"vellum\"]},\n    {\"a_id\": \"AX-014\", \"b_tags\": [\"drama\", \"fiction\", \"folio\", \"manual\"]},\n    {\"a_id\": \"AX-015\", \"b_tags\": [\"fiction\", \"manual\", \"score\", \"vellum\"]},\n    {\"a_id\": \"AX-017\", \"b_tags\": [\"codex\", \"essay\", \"score\", \"vellum\"]},\n    {\"a_id\": \"AX-021\", \"b_tags\": [\"atlas\", \"codex\", \"folio\", \"vellum\"]},\n    {\"a_id\": \"AX-023\", \"b_tags\": [\"fiction\", \"poetry\", \"scroll\", \"vellum\"]},\n    {\"a_id\": \"AX-026\", \"b_tags\": [\"atlas\", \"manual\", \"poetry\", \"score\"]},\n    {\"a_id\": \"AX-027\", \"b_tags\": [\"fiction\", \"folio\", \"poetry\", \"scroll\"]},\n    {\"a_id\": \"AX-028\", \"b_tags\": [\"atlas\", \"essay\", \"poetry\", \"score\"]}\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 619,
+"out": 471
+}
+},
+"e183f31303ad9c90d2ed2c1b": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0015\", \"SHP-0019\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 677,
+"out": 49
+}
+},
+"e1968b4765d9f05bb27c8754": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0024\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0011\",\"SHP-0012\",\"SHP-0017\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 216,
+"out": 62
+}
+},
+"e1b76c182660ca0f4f8e8e6c": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0020\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0016\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 552,
+"out": 77
+}
+},
+"e1be992aef842caa0b203c23": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0011\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0023\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 554,
+"out": 100
+}
+},
+"e2ccc7e616348a197353bf5d": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0011\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 602,
+"out": 111
+}
+},
+"e419644e50e4092f64d4ce3d": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0011\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 562,
+"out": 70
+}
+},
+"e44188939704258703163ab9": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\", \"SHP-0011\", \"SHP-0013\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0021\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 601,
+"out": 86
+}
+},
+"e45d7c1e4bc00e2bffe0e402": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0017\", \"SHP-0012\", \"SHP-0011\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-004\",\n      \"shipment_ids\": []\n    },\n    {\n      \"news_id\": \"NEWS-006\",\n      \"shipment_ids\": []\n    }\n  ]\n}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 467,
+"out": 1661
+}
+},
+"e6904abfe03cf9c5ac808ce6": {
+"content": "{\"answer\": [{\"a_id\": \"AX-000\", \"b_tags\": [\"atlas\", \"poetry\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-001\", \"b_tags\": [\"atlas\", \" \" , \"folio\", \"score\"]}, {\"a_id\": \"AX-002\", \"b_tags\": [\"drama\", \"fiction\", \"quire\", \"vellum\"]}, {\"a_id\": \"AX-008\", \"b_tags\": [\"codex\", \"folio\", \"poetry\", \"quire\"]}, {\"a_id\": \"the_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_idid_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_id_context_id_id_id_id_id_id_id_id_id_id_context_id_id_id_id_id_id_id_id_id_id_id_context_id_id_id_id_id_id_id_id_context_id_id_id_id_id_id_context_id_id_id_id_id_context_id_id_id_id_context_id_id_id_id_context_id_id_id_context_id_id_id_context_id_id_context_id_id_context_id_id_context_id_id_context_id_id_context_id_id_context_id_d_id_id_context_id_d_id_context_id_d_id_context_id_d_id_context_id_d_id_context_id_d_id_context_id_d_id_context_id_d_id_context_id_d_id_context_id_d_id_context_id_d_id_context_id_d_id_context_id_d_id_context_id_d_id_context_id_d_id",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 499,
+"out": 1500
+}
+},
+"e90b583bdd21e7089f52f0ff": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0024\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0017\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 543,
+"out": 46
+}
+},
+"e938be2f5c077cdcd72e6fad": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0023\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0007\", \"SHP-0011\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 217,
+"out": 79
+}
+},
+"ec61b20a9b22254fb66c77f4": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0008\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0011\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 558,
+"out": 67
+}
+},
+"ecd5414e65e597c07ab442f0": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0008\",\"SHP-0016\"]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 543,
+"out": 1001
+}
+},
+"eebdf4a3879bc981ef447782": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0024\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0012\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 550,
+"out": 100
+}
+},
+"efd6c2141c43c333f12d82eb": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0021\", \"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0004\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 225,
+"out": 88
+}
+},
+"f0345146ab85b88770b0170e": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0020\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0016\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 552,
+"out": 111
+}
+},
+"f12c43b774692b550e9c93bb": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0024\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0011\",\"SHP-0012\",\"SHP-0017\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 216,
+"out": 63
+}
+},
+"f286a68e4beeb46438047987": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-003\",\n      \"shipment_ids\": []\n    },\n    {\n      \"news_id\": \"NEWS-004\",\n      \"shipment_ids\": []\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0021\"]\n    },\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0004\"]\n    },\n    {\n      \"news_id\": \"NEWS-007\",\n      \"shipment_ids\": []\n    },\n    {\n      \"news_id\": \"NEWS-005\",\n      \"shipment_ids\": []\n    },\n    {\n      \"news_id\": \"NEWS-006\",\n      \"shipment_ids\": []\n    },\n    {\n      \"news_id\": \"NEWS-008\",\n      \"shipment_ids\": []\n    }\n  ]\n}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 522,
+"out": 1423
+}
+},
+"f6086770e5305b9522f76541": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0022\"]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\"]}]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 511,
+"out": 48
+}
+},
+"f78a3b998149cc2184797d95": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0007\",\n        \"SHP-0011\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0023\"\n      ]\n    }\n  ]\n}",
+"model": "google/gemma-4-31b-qat",
+"usage": {
+"in": 235,
+"out": 111
+}
+},
+"fa8f7762cadb2605bc69607a": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\n        \"SHP-0008\",\n        \"SHP-0017\"\n      ]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\n        \"SHP-0022\"\n      ]\n    }\n  ]\n}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 209,
+"out": 105
+}
+},
+"faa45a7109f944dad8ae9dcf": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0004\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0021\", \"SHP-0024\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 552,
+"out": 88
+}
+},
+"fd42f6f1da565ab779281c5b": {
+"content": "{\n  \"answer\": [\n    {\"a_id\": \"AX-000\", \"b_tags\": [\"drama\", \"essay\", \"poetry\", \"scroll\"]},\n    {\"a_id\": \"AX-008\", \"b_tags\": [\"drama\", \"folio\", \"poetry\", \"scroll\"]},\n    {\"a_id\": \"AX-010\", \"b_tags\": [\"atlas\", \"codex\", \"fiction\", \"folio\"]},\n    {\"a_id\": \"AX-011\", \"b_tags\": [\"essay\", \"manual\", \"quire\", \"score\"]},\n    {\"a_id\": \"AX-012\", \"b_tags\": [\"atlas\", \"folio\", \"poetry\", \"quire\"]},\n    {\"a_id\": \"AX-014\", \"b_tags\": [\"codex\", \"fiction\", \"folio\", \"vellum\"]},\n    {\"a_id\": \"AX-020\", \"b_tags\": [\"essay\", \"poetry\", \"quire\", \"score\"]},\n    {\"a_id\": \"AX-021\", \"b_tags\": [\"fiction\", \"score\", \"scroll\", \"vellum\"]},\n    {\"a_id\": \"AX-022\", \"b_tags\": [\"codex\", \"drama\", \"quire\", \"scroll\"]},\n    {\"a_id\": \"AX-023\", \"b_tags\": [\"atlas\", \"essay\", \"manual\", \"score\"]},\n    {\"a_id\": \"AX-025\", \"b_tags\": [\"codex\", \"fiction\", \"manual\", \"quire\"]},\n    {\"a_id\": \"AX-026\", \"b_tags\": [\"atlas\", \"fiction\", \"manual\", \"score\"]}\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 504,
+"out": 374
+}
+},
+"fd76447082f1b4f98e42ff28": {
+"content": "{\"answer\": [{\"a_id\": \"AX-002\", \"b_tags\": [\"atlas\", \"fiction\", \"manual\", \"quire\"]}, {\"a_id\": \"AX-003\", \"b_tags\": [\"fiction\", \"folio\", \"poetry\", \"scroll\"]}, {\"a_id\": \"AX-008\", \"b_tags\": [\"drama\", \"poetry\", \"score\", \"scroll\"]}, {\"a_id\": \"PT-010\", \"b_tags\": [\"codex\", \"PT-010\", \"PT-010\", \"PT-010\"]}, {\"a_id\": \"AX-010\", \"b_tags\": [\"codex\", \"manual\", \"poetry\", \"score\"]}, {\"a_id\": \"AX-011\", \"b_tags\": [\"folio\", \"poetry\", \"score\", \"scroll\"]}, {\"a_id\": \"AX-014\", \"b_tags\": [\"fiction\", \"quire\", \"score\", \"vellum\"]}, {\"a_id\": \"AX-015\", \"b_tags\": [ \"atlas\", \"essay\", \"poetry\", \"scroll\"]}, {\"a_id\": \"AX-016\", \"b_tags\": [\"essay\", \"manual\", \"poetry\", \"scroll\"]}, {\"a_id\": \"AX-017\", \"b_tags\": [\"codex\", \"manual\", \"quire\", \"score\"]}, {\"a_id\": \"AX-018\", \"b_tags\": [\"atlas\", \"drama\", \"poetry\", \"vellum\"]}, {\"a_id\": \"AX-022\", \"b_tags\": [\"PT-010\", \"PT-010\", \"PT-010\", \"PT-011\"]}, {\"a_id\": \"AX-024\", \"b_tags\": [\"atlas\", \"drama\", \"fiction\", \"vellum\"]}, {\"a_id\": \"AX-025\", \"b_tags\": [\"codex\", \"drama\", \"fiction\", \"poetry\"]}, {\"a_id\": \"AX-027\", \"b_tags\": [\"codex\", \"A-027\", \"score\", \"vellum\"]}, {\"a_id\": \"AX-028\", \"b_tags\": [\"codex\", \"essay\", \"fiction\", \"quire\"]}, {\"a_id\": \"AX-029\", \"b_tags\": [\"PT-010\", \"PT-010\", \"PT-011\", \"PT-012\"]}, {\"a_id\": \"AX-030\", \"b_tags\": [\"PT-010\", \"PT-010\", \"PT-011\", \"PT-012\"]}, {\"a_id\": \"AX-031\", \"b_tags\": [\"PT-010\", \"PT-011\", \"PT-012\", \"PT-013\"]}, {\"a_id\": \"AX-032\", \"b_tags\": [\"PT-010\", \"PT-011\", \"PT-012\", \"PT-013\"]}, {\"a_id\": \"id_001\", \"b_tags\": [\"PT-010\", \"PT-011\", \"PT-012\", \"PT-013\"]}, {\"a_id\": \"AX-033\", \"b_tags\": [\"PT-010\", \"PT-011\", \"PT-012\", \"PT-013\"]}, {\"a_id\": \"AX-034\", \"b_tags\": [\"thought_001\", \"thought_002\", \"thought_001\", \"thought_002\"]}, {\"a_id\": \"AX-035\", \"b_tags\": [\"thought_001\", \"thought_002\", \"thought_001\", \"thought_002\"]}, {\"a_id\": \"PT-010\", \"b_tags\": [\"PT-010\", \"PT-010\", \"PT-011\", \"PT-011\"]}, {\"a_id\": \"AX-036\", \"b_tags\": [\"thought_001\", \"thought_002\", \"thought_010\", \"thought_002\"]}, {\"a_id\": \"AX-037\", \"b_tags\": [\"thought_001\", \"thought_002\", \"thought_010\", \"thought_002\"]}, {\"a_id\": \"AX-038\", \"b_tags\": [\"thought_001\", \"thought_002\", \"thought_010\", \"thought_002\"]}, {\"a_id\": \"AX-039\", \"b_tags\": [\"thought_001\", \"thought_002\", \"thought_010\", \"thought_002\"]}, {\"a_id\": \"AX-040\", \"b_tags\": [\"thought_001\", \"thought_002\", \"thought_010\", \"thought_002\"]}, {\"a_id\": \"AX-041\", \"b_tags\": [\"thought_001\", \"thought_002\", \"thought_010\", \"thought_002\"]}, {\"a_id\": \"AX-042\", \"b_tags\": [\"typo_001\", \"typo_002\", \"typo_001\", \"typo_002\"]}, {\"a_id\": \"AX-042\", \"b_tags\": [\"typo_001\", \"typo_002\", \"typo_001\", \"typo_002\"]}, {\"a_id\": \"AX-043\", \"b_tags\": [\"typo_001\", \"typo_000\", \"typo_001\", \"typo_000\"]}, {\"a_id\": \"AX-044\", \"b_tags\": [\"typo_001\", \"typo_000\", \"typo_001\", \"typo_000\"]}, {\"a_id\": \"PT-010\", \"b_tags\": [\"typo_001\", \"PT-010\", \"typo_001\", \"typo_000\"]}, {\"a_id\": \"AX-045\", \"b_tags\": [\"typo_001\", \"typo_000\", \"typo_001\", \"typo_000\"]}, {\"a_id\": \"AX-046\", \"b_tags\": [\"typo",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 576,
+"out": 1500
+}
+},
+"feee782d365105de58f8a042": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0008\"]}]}",
+"model": "qwen/qwen3.6-35b-a3b",
+"usage": {
+"in": 158,
+"out": 25
+}
+},
+"ff58429c480c58146f417e62": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-002\",\"shipment_ids\":[]},{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0008\"]},{\"news_id\":\"NEWS-008\",\"shipment_ids\":[]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 422,
+"out": 1248
+}
+},
+"ff7848d8408dceb34da5c691": {
+"content": "{\n  \"answer\": [\n    {\n      \"news_id\": \"NEWS-001\",\n      \"shipment_ids\": [\"SHP-0008\", \"SHP-0024\"]\n    },\n    {\n      \"news_id\": \"NEWS-002\",\n      \"shipment_ids\": [\"SHP-0011\"]\n    }\n  ]\n}",
+"model": "qwen-3-8b-instruct",
+"usage": {
+"in": 528,
+"out": 79
+}
+},
+"ff96d29dfae045fcd6625249": {
+"content": "{\"answer\": [{\"news_id\": \"NEWS-001\", \"shipment_ids\": [\"SHP-0007\", \"SHP-0011\"]}, {\"news_id\": \"NEWS-002\", \"shipment_ids\": [\"SHP-0023\"]}]}",
+"model": "google/gemma-4-12b-qat",
+"usage": {
+"in": 235,
+"out": 69
+}
+},
+"ffeb72b47da0d73c1c6bb770": {
+"content": "{\"answer\":[{\"news_id\":\"NEWS-001\",\"shipment_ids\":[\"SHP-0015\"]},{\"news_id\":\"NEWS-002\",\"shipment_ids\":[\"SHP-0002\",\"SHP-0006\",\"SHP-0014\",\"SHP-0019\"]},{\"news_id\":\"NEWS-004\",\"shipment_ids\":[]},{\"news_id\":\"NEWS-008\",\"shipment_ids\":[]}]}",
+"model": "deepseek-v4-pro-260425",
+"usage": {
+"in": 491,
+"out": 1849
+}
+}
+}
